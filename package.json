@@ -1,7 +1,10 @@
 {
-  "name": "my-project",
+  "name": "weledi-tech",
   "version": "0.1.0",
   "private": true,
+  "description": "Weledi Tech company website",
+  "author": "Weledi Tech",
+  "license": "UNLICENSED",
   "packageManager": "pnpm@12.3.4",
   "scripts": {
     "dev": "next dev",
