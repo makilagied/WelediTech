@@ -311,3 +311,7 @@ button.button-primary { border: 0; cursor: pointer; }
   .hero h1 { font-size: clamp(60px, min(8.4vw, 13.5svh), 116px); }
   .system-stage { min-height: clamp(280px, min(39vw, 66svh - 150px), 430px); }
 }
+
+/* Hide the page scrollbar (scrolling still works with wheel, trackpad, keyboard and touch). */
+html { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar { display: none; }

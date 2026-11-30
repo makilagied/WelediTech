@@ -90,6 +90,8 @@ Almost all styling is **hand-written CSS in `app/globals.css`, not Tailwind util
   - It works only because `.weledi-shell` uses `overflow: clip`; `overflow: hidden` precedes it as a fallback for older browsers. Never put `overflow: hidden/auto/scroll` on an ancestor of the header.
   - `.is-scrolled` fades in the frosted, full-width `.site-header::before`.
   - `html { scroll-padding-top }` must stay equal to the header height (82px, or 72px on phones).
+- **Smooth scrolling:** `components/site/smooth-scroll.tsx`, mounted in `RootDocument`, uses Lenis to smooth wheel and trackpad scrolling. Touch scrolling stays native, and Lenis turns itself off for reduced motion. The same component handles `#section` links itself, both same-page clicks and arriving with a hash. It measures the target with `offsetTop`, which ignores the scroll-reveal `transform`, and subtracts `scroll-padding-top`, so sections land exactly under the header. Keep Lenis's own `anchors` option off: it and `scrollIntoView` measure the transformed box, which lands 24px off. Keep that option on: with it off, Lenis holds the scroll position and section links stop moving the page.
+- **Hidden scrollbar:** the page scrollbar is hidden on purpose (end of `globals.css`). Scrolling still works with wheel, trackpad, keyboard and touch.
 - **Scroll reveal:** `ScrollReveal` adds `motion-ready` to `<html>` and `is-visible` to `.scroll-reveal` sections as they enter view (12% visible). It removes the class again once a section is fully off screen, so sections animate out and back in on every pass. It also re-runs on navigation. Content is hidden only under `.motion-ready`, so it stays visible without JS or with reduced motion.
 
 ### Images
