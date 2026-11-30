@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     siteTitle: 'Weledi Tech | Complexity in. Clarity out.',
     siteDescription:
-      'Weledi Tech is a software engineering partner that brings your systems, data, and ideas together into clear, dependable software built to move your business forward.',
+      'Weledi Tech is a software engineering partner in Tanzania. We build websites, mobile apps, and business systems, connect them to payments, USSD, SMS, and government platforms, and keep them running.',
     ogImage: '/og-en.jpg',
     ogAlt: 'Weledi Tech — complexity in, clarity out',
   },
@@ -22,7 +22,6 @@ export const en: Dictionary = {
       closeMenu: 'Close navigation',
     },
     language: { label: 'Choose language' },
-    learnMore: 'Learn more',
     breadcrumb: { label: 'Breadcrumb', home: 'Weledi', services: 'Services' },
     contactCta: {
       kicker: 'HAVE A CHALLENGE IN MIND?',
@@ -32,22 +31,20 @@ export const en: Dictionary = {
       asideLabel: 'GOOD WORK STARTS WITH A CONVERSATION',
     },
     servicePage: {
-      buildKicker: 'WHAT WE BUILD',
-      processKicker: 'HOW WE DELIVER',
+      deliverKicker: 'WHAT WE DELIVER',
+      processKicker: 'HOW WE WORK',
       processTitleLines: ['Start wide.', 'Land precisely.'],
       processIntro:
         'Every engagement follows the same converging path: gather every input, focus on what matters, engineer in steps, and refine in real use.',
       expectKicker: 'WHAT YOU CAN EXPECT',
       expectTitleLines: ['Clarity at', 'every step.'],
       expectIntro: 'The standards we bring to every project, whatever its size.',
-      relatedKicker: 'MORE SERVICES',
-      relatedTitle: 'Explore our other services',
+      relatedTitle: 'Related services',
       ctaButton: 'Talk to us about this',
     },
     footer: {
       note: 'Many moving parts. One clear direction.',
       rights: 'All rights reserved.',
-      servicesTitle: 'Services',
       companyTitle: 'Company',
       contactTitle: 'Contact',
     },
@@ -72,13 +69,13 @@ export const en: Dictionary = {
       imageAlt: 'Streams of light and data converging into a single bright point',
       toplineLeft: 'WELEDI / SYSTEMS',
       toplineRight: 'MANY INPUTS · ONE DIRECTION',
-      controlLabel: 'EXPLORE OUR CAPABILITIES',
-      tabsLabel: 'Weledi Tech capabilities',
+      controlLabel: 'EXPLORE WHAT WE DO',
+      tabsLabel: 'Weledi Tech service groups',
     },
     capabilities: [
-      { label: 'Engineering', title: 'Many requirements. One coherent product.', detail: 'Software shaped around the way your business really works.' },
-      { label: 'Cloud platforms', title: 'Scattered infrastructure, brought into line.', detail: 'Resilient platforms that are simpler to run and ready for real demand.' },
-      { label: 'Applied intelligence', title: 'Noise in. Useful signal out.', detail: 'AI and data, focused on the decisions that matter most.' },
+      { label: 'Build', title: 'Many requirements. One coherent product.', detail: 'Websites, mobile apps, and business systems shaped around how you work.' },
+      { label: 'Connect', title: 'Payments, phones, and public systems, working as one.', detail: 'Mobile money, USSD, SMS, and government integrations, done properly.' },
+      { label: 'Grow', title: 'Keep improving long after launch.', detail: 'Data, modernization, advice, and support that keep you moving.' },
     ],
     rail: {
       ariaLabel: 'From complexity to clarity',
@@ -88,8 +85,8 @@ export const en: Dictionary = {
     },
     servicesSection: {
       kicker: 'WHAT WE DO',
-      titleLines: ['Four disciplines.', 'One outcome.'],
-      intro: 'Product thinking, engineering, cloud, and data working as one team, so every decision points toward the same result.',
+      titleLines: ['Many services.', 'One partner.'],
+      intro: 'From the first design to the systems that run your business every day, we build, connect, and look after the technology you depend on.',
     },
     approach: {
       kicker: 'HOW WE WORK',
@@ -128,125 +125,232 @@ export const en: Dictionary = {
     },
   },
 
+  serviceGroups: {
+    build: { name: 'Build', intro: 'Design and build the digital products your customers and teams use every day.' },
+    connect: { name: 'Connect', intro: 'Plug your systems into the payments, phones, public services, and cloud that Tanzania runs on.' },
+    grow: { name: 'Grow', intro: 'Improve what you have, plan what’s next, and keep everything running smoothly.' },
+  },
+
   services: {
-    'custom-software': {
-      name: 'Custom software',
-      summary: 'Web applications and digital products that pull scattered workflows into one clear, dependable experience.',
-      tags: ['Product engineering', 'Web applications'],
-      metaTitle: 'Custom software development',
+    // ---------- Build ----------
+    'web-development': {
+      name: 'Websites & web apps',
+      summary: 'Company websites, portals, and web platforms.',
+      metaTitle: 'Website and web application development',
       metaDescription:
-        'Weledi Tech designs and builds custom web applications and digital products that bring scattered workflows into one clear, dependable system.',
-      heroTitleLines: ['Custom software,', 'shaped around you.'],
+        'Weledi Tech designs and builds fast, secure websites, customer portals, and web applications for businesses and organizations in Tanzania.',
+      heroTitleLines: ['Websites that', 'work for you.'],
       heroIntro:
-        'Off-the-shelf tools rarely fit the way your organization really works. We design and build web applications and digital products around your people, your processes, and the results you need.',
-      buildTitleLines: ['Software that fits', 'the way you work.'],
-      buildIntro: 'From customer-facing products to internal tools, we build software that removes friction instead of adding it.',
-      build: [
-        { title: 'Customer-facing applications', description: 'Portals, platforms, and web apps your customers can rely on, designed for clarity on any device.' },
-        { title: 'Internal systems', description: 'Tools that replace spreadsheets and manual steps with one dependable source of truth for your team.' },
-        { title: 'Dashboards and reporting', description: 'Clear views of the numbers that matter, built on data you can trust.' },
-        { title: 'Integrations and APIs', description: 'Connections between your systems, partners, and payment providers, so information flows without re-entry.' },
-      ],
-      process: [
-        { title: 'Gather', description: 'Talk with the people who will use the software to understand how work really happens today.' },
-        { title: 'Focus', description: 'Agree on priorities and early designs before building, so effort goes where it matters.' },
-        { title: 'Engineer', description: 'Build in short cycles, with working software to review at every step.' },
-        { title: 'Refine', description: 'Launch with care, then keep improving based on how people actually use it.' },
-      ],
-      expect: [
-        { title: 'Visible progress', description: 'Working software early and often, not long silences followed by surprises.' },
-        { title: 'Built to last', description: 'Clean, documented code your team can understand, maintain, and extend.' },
-        { title: 'Security from day one', description: 'Access control, data protection, and reliability considered from the first design.' },
+        'From your company website to customer portals and online platforms, we build fast, secure web experiences that are easy to use and easy to manage.',
+      deliverTitleLines: ['Built for speed,', 'built to last.'],
+      deliverIntro: 'Everything you need to be found, trusted, and used online.',
+      deliver: [
+        { title: 'Company websites', description: 'Fast, professional sites that explain what you do and turn visitors into enquiries.' },
+        { title: 'Customer portals', description: 'Secure areas where customers can apply, pay, track requests, or manage their accounts.' },
+        { title: 'Web platforms', description: 'Marketplaces, booking systems, and online services built around your business model.' },
+        { title: 'Content you control', description: 'Simple tools to update pages, news, and products without calling a developer.' },
       ],
     },
-    'cloud-platforms': {
-      name: 'Cloud platforms',
-      summary: 'Secure foundations that consolidate your infrastructure and make it easier to scale, ship, and evolve with confidence.',
-      tags: ['Cloud architecture', 'Platform engineering'],
-      metaTitle: 'Cloud platforms and infrastructure',
+    'mobile-app-development': {
+      name: 'Mobile apps',
+      summary: 'Android and iOS apps for customers and teams.',
+      metaTitle: 'Mobile app development',
       metaDescription:
-        'Weledi Tech designs secure, dependable cloud platforms that consolidate your infrastructure and make it easier to scale, ship, and evolve.',
-      heroTitleLines: ['Cloud foundations', 'you can build on.'],
+        'Weledi Tech designs and builds Android and iOS apps for customers and field teams, connected to the systems your business already uses.',
+      heroTitleLines: ['Mobile apps', 'people keep using.'],
       heroIntro:
-        'Servers, services, and environments added one at a time become hard to run and harder to trust. We design cloud platforms that bring them into line: secure, observable, and ready for real demand.',
-      buildTitleLines: ['Infrastructure,', 'brought into line.'],
-      buildIntro: 'Everything your systems need to run securely, scale smoothly, and change without drama.',
-      build: [
-        { title: 'Cloud architecture', description: 'A clear design for where your systems run, how they connect, and how they grow.' },
-        { title: 'Migration', description: 'A planned move from on-premise servers or ageing hosting to the cloud, with minimal disruption.' },
-        { title: 'Deployment pipelines', description: 'Automated, repeatable releases, so shipping changes becomes routine instead of risky.' },
-        { title: 'Monitoring and resilience', description: 'Visibility into how your systems behave, with backups and recovery planned before they’re needed.' },
-      ],
-      process: [
-        { title: 'Gather', description: 'Review what you run today, what it costs, and where the risks are.' },
-        { title: 'Focus', description: 'Agree on a target architecture and a step-by-step plan to get there.' },
-        { title: 'Engineer', description: 'Build the platform in stages, moving workloads safely and verifying each step.' },
-        { title: 'Refine', description: 'Tune performance and cost over time as your usage grows.' },
-      ],
-      expect: [
-        { title: 'Security by design', description: 'Access, encryption, and network boundaries planned from the start.' },
-        { title: 'Predictable costs', description: 'Infrastructure sized to real demand, with clear visibility into what you spend.' },
-        { title: 'Fewer surprises', description: 'Monitoring and alerts that flag issues before your customers notice them.' },
+        'Your customers and teams live on their phones. We design and build Android and iOS apps that are fast, dependable on everyday networks, and connected to the systems behind them.',
+      deliverTitleLines: ['Apps for customers', 'and for your team.'],
+      deliverIntro: 'From the app your customers download to the tools your field staff rely on.',
+      deliver: [
+        { title: 'Customer apps', description: 'Apps for ordering, booking, payments, and self-service that keep customers coming back.' },
+        { title: 'Field and staff apps', description: 'Tools for data collection, sales, inspections, and deliveries, including offline use where coverage is weak.' },
+        { title: 'Backends and APIs', description: 'The secure servers and connections that power your app and link it to your existing systems.' },
+        { title: 'Launch and updates', description: 'Publishing to the app stores, monitoring after launch, and regular improvements.' },
       ],
     },
-    'applied-intelligence': {
-      name: 'Applied intelligence',
-      summary: 'AI and data capabilities that turn noise into signal, built around meaningful work instead of novelty.',
-      tags: ['AI integration', 'Data systems'],
-      metaTitle: 'AI and data solutions',
+    'custom-business-systems': {
+      name: 'Custom business systems',
+      summary: 'ERP, school, hospital, SACCOS, POS, and HR systems.',
+      metaTitle: 'Custom business systems and management software',
       metaDescription:
-        'Weledi Tech builds practical AI and data systems that turn scattered information into clear insight and useful automation.',
+        'Weledi Tech builds custom management systems, including ERP, school, hospital, SACCOS, inventory, POS, and HR systems, shaped around how your organization works.',
+      heroTitleLines: ['Systems shaped', 'around your work.'],
+      heroIntro:
+        'Generic software makes you change how you work. We build management systems around your processes, from ERP and inventory to school, hospital, SACCOS, and HR systems.',
+      deliverTitleLines: ['One system.', 'Every department.'],
+      deliverIntro: 'Replace scattered spreadsheets and disconnected tools with one dependable source of truth.',
+      deliver: [
+        { title: 'ERP and operations', description: 'Finance, procurement, inventory, and sales in one connected system.' },
+        { title: 'Sector systems', description: 'School, hospital, SACCOS, and other systems built for how your sector really works.' },
+        { title: 'POS and inventory', description: 'Point-of-sale and stock tracking that keep every branch in sync.' },
+        { title: 'HR and payroll', description: 'Staff records, leave, and payroll workflows with clear approvals.' },
+      ],
+    },
+    'ui-ux-design': {
+      name: 'UI/UX design',
+      summary: 'Research, prototypes, and interfaces people enjoy.',
+      metaTitle: 'UI/UX design',
+      metaDescription:
+        'Weledi Tech designs clear, accessible digital products, from user research and prototypes to polished interfaces and design systems.',
+      heroTitleLines: ['Design that', 'feels simple.'],
+      heroIntro:
+        'Good design turns complicated processes into experiences people understand at a glance. We research, prototype, and design interfaces that are clear, accessible, and ready to build.',
+      deliverTitleLines: ['Clear for users.', 'Ready for engineers.'],
+      deliverIntro: 'Design work grounded in real users and connected to how the product will be built.',
+      deliver: [
+        { title: 'User research', description: 'Conversations and testing with the people you serve, so decisions rest on evidence.' },
+        { title: 'Prototypes', description: 'Clickable designs you can test and refine before anything is built.' },
+        { title: 'Interface design', description: 'Polished screens for web and mobile that reflect your brand and work for everyone.' },
+        { title: 'Design systems', description: 'Reusable components and guidelines that keep every product consistent.' },
+      ],
+    },
+
+    // ---------- Connect ----------
+    'payment-integration': {
+      name: 'Payment integrations',
+      summary: 'Mobile money, bank, card, and GePG payments.',
+      metaTitle: 'Payment integration: mobile money, banks, cards, and GePG',
+      metaDescription:
+        'Weledi Tech connects your systems to mobile money, bank APIs, card payments, and GePG, with secure, traceable transactions and clean reconciliation.',
+      heroTitleLines: ['Every way to pay,', 'in one flow.'],
+      heroIntro:
+        'Your customers pay with mobile money, bank transfers, and cards, and government payments run through GePG. We integrate them into your systems with secure, traceable transactions and clean reconciliation.',
+      deliverTitleLines: ['Get paid.', 'Stay reconciled.'],
+      deliverIntro: 'Collections and payouts connected end to end, from checkout to your books.',
+      deliver: [
+        { title: 'Mobile money', description: 'Collect payments and send payouts through mobile money wallets.' },
+        { title: 'Bank and card payments', description: 'Bank API and card payment integrations for online and in-person transactions.' },
+        { title: 'GePG integration', description: 'Government bill payments through the Government e-Payment Gateway.' },
+        { title: 'Reconciliation', description: 'Automatic matching of transactions to invoices, with clear reports for finance.' },
+      ],
+    },
+    'ussd-sms': {
+      name: 'USSD & SMS solutions',
+      summary: 'USSD menus and SMS services for every phone.',
+      metaTitle: 'USSD and SMS solutions',
+      metaDescription:
+        'Weledi Tech builds USSD menus, bulk SMS, and SMS-based services that reach customers on any phone, with or without internet.',
+      heroTitleLines: ['Services that work', 'on any phone.'],
+      heroIntro:
+        'Not every customer has a smartphone or data. USSD and SMS reach everyone. We build menus, notifications, and two-way SMS services that connect directly to your systems.',
+      deliverTitleLines: ['Simple menus.', 'Serious reach.'],
+      deliverIntro: 'Channels that work on basic phones, anywhere there is network coverage.',
+      deliver: [
+        { title: 'USSD applications', description: 'Menu-driven services for balances, payments, registrations, and requests.' },
+        { title: 'Bulk SMS', description: 'Reliable messaging for alerts, reminders, and campaigns, with delivery reports.' },
+        { title: 'Two-way SMS', description: 'Keyword and reply-based services that let customers interact by text.' },
+        { title: 'System integration', description: 'USSD and SMS connected to your databases, payments, and business rules.' },
+      ],
+    },
+    'government-integrations': {
+      name: 'Government integrations',
+      summary: 'Connections to public systems such as TRA and NIDA.',
+      metaTitle: 'Government system integrations',
+      metaDescription:
+        'Weledi Tech integrates your systems with public platforms such as TRA fiscal devices (EFD/VFD) and NIDA identity verification, so compliance becomes part of your workflow.',
+      heroTitleLines: ['Compliance,', 'built in.'],
+      heroIntro:
+        'Working with public systems is part of doing business. We connect your software to platforms such as TRA fiscal devices (EFD/VFD) and NIDA identity verification, so compliance happens automatically.',
+      deliverTitleLines: ['Public systems,', 'connected properly.'],
+      deliverIntro: 'Integrations designed around official requirements and tested against real scenarios.',
+      deliver: [
+        { title: 'Tax and fiscal devices', description: 'Connect sales and billing to TRA EFD/VFD requirements, so receipts are compliant by default.' },
+        { title: 'Identity verification', description: 'Verify customers and staff against national ID services such as NIDA.' },
+        { title: 'Government payments', description: 'Bill and payment flows connected to GePG.' },
+        { title: 'Reporting', description: 'Accurate data exchange and reports for the authorities you work with.' },
+      ],
+    },
+    'cloud-devops': {
+      name: 'Cloud hosting & DevOps',
+      summary: 'Secure hosting, deployments, monitoring, and backups.',
+      metaTitle: 'Cloud hosting and DevOps',
+      metaDescription:
+        'Weledi Tech sets up and runs secure cloud hosting, automated deployments, monitoring, and backups, so your systems stay fast and available.',
+      heroTitleLines: ['Always on.', 'Always ready.'],
+      heroIntro:
+        'Great software needs a solid home. We set up secure hosting, automate deployments, and monitor your systems, so they stay fast, available, and protected.',
+      deliverTitleLines: ['Solid foundations.', 'Fewer surprises.'],
+      deliverIntro: 'The platforms and practices that keep your systems secure, fast, and recoverable.',
+      deliver: [
+        { title: 'Cloud hosting', description: 'Secure, right-sized hosting for websites, apps, and business systems.' },
+        { title: 'Automated deployments', description: 'Pipelines that release updates safely and repeatably, without downtime drama.' },
+        { title: 'Monitoring and alerts', description: 'Visibility into performance and errors, with alerts before users notice.' },
+        { title: 'Backups and recovery', description: 'Regular backups and a tested plan to restore service quickly.' },
+      ],
+    },
+
+    // ---------- Grow ----------
+    'ai-data-analytics': {
+      name: 'AI, data & analytics',
+      summary: 'Dashboards, reporting, automation, and AI assistants.',
+      metaTitle: 'AI, data, and analytics solutions',
+      metaDescription:
+        'Weledi Tech turns your data into dashboards, reports, automation, and AI assistants that support better decisions.',
       heroTitleLines: ['Noise in.', 'Useful signal out.'],
       heroIntro:
-        'Most organizations have more data than insight. We build practical AI and data systems that bring scattered information together and turn it into decisions, automation, and answers people can use.',
-      buildTitleLines: ['Practical AI,', 'grounded in your data.'],
-      buildIntro: 'Capabilities that make complex information useful, chosen for the problem rather than the hype.',
-      build: [
-        { title: 'Data foundations', description: 'Pipelines and stores that bring scattered data together, cleaned and ready to use.' },
-        { title: 'Insight and reporting', description: 'Analysis and dashboards that show what’s happening and why.' },
-        { title: 'Intelligent automation', description: 'AI that handles repetitive work, such as sorting documents, answering common questions, or flagging exceptions.' },
-        { title: 'AI assistants', description: 'Assistants grounded in your own information, built with clear limits and human oversight.' },
-      ],
-      process: [
-        { title: 'Gather', description: 'Identify the decisions and tasks where better information makes the biggest difference.' },
-        { title: 'Focus', description: 'Check the data you have, choose the right approach, and define how success will be measured.' },
-        { title: 'Engineer', description: 'Build, test against real examples, and integrate with the tools people already use.' },
-        { title: 'Refine', description: 'Monitor accuracy in use and keep improving as your data and needs evolve.' },
-      ],
-      expect: [
-        { title: 'Useful over novel', description: 'We start from the problem, not the technology, and say so when AI isn’t the answer.' },
-        { title: 'Human in the loop', description: 'Clear checks where judgment matters, so automation supports people instead of surprising them.' },
-        { title: 'Responsible data use', description: 'Privacy and data protection considered at every step.' },
+        'Most organizations have more data than insight. We bring your information together and turn it into dashboards, reports, automation, and AI assistants people actually use.',
+      deliverTitleLines: ['Practical AI,', 'grounded in your data.'],
+      deliverIntro: 'Capabilities chosen for the problem, not the hype.',
+      deliver: [
+        { title: 'Dashboards and reporting', description: 'Clear, up-to-date views of the numbers that run your business.' },
+        { title: 'Data foundations', description: 'Pipelines that bring scattered data together, cleaned and ready to use.' },
+        { title: 'Automation', description: 'Workflows that handle repetitive tasks such as data entry, matching, and notifications.' },
+        { title: 'AI assistants', description: 'Assistants grounded in your own information, with clear limits and human oversight.' },
       ],
     },
-    modernization: {
-      name: 'Modernization',
-      summary: 'A clear path from tangled legacy systems to maintainable technology, with business continuity in mind.',
-      tags: ['System renewal', 'Technical direction'],
+    'system-modernization': {
+      name: 'System modernization',
+      summary: 'Upgrade ageing systems without disrupting work.',
       metaTitle: 'Legacy system modernization',
       metaDescription:
-        'Weledi Tech helps organizations move from tangled legacy systems to maintainable, modern technology without disrupting the business.',
+        'Weledi Tech upgrades and replaces ageing systems step by step, moving you to modern, maintainable technology without disrupting your operations.',
       heroTitleLines: ['Old systems,', 'a clear way forward.'],
       heroIntro:
         'Ageing systems slow teams down, but replacing everything at once is risky. We map what you have, decide what to keep, and move you step by step to technology that’s easier to run and change.',
-      buildTitleLines: ['Renewal without', 'disruption.'],
-      buildIntro: 'A step-by-step path from systems that hold you back to technology that moves with you.',
-      build: [
+      deliverTitleLines: ['Renewal without', 'disruption.'],
+      deliverIntro: 'A staged path from systems that hold you back to technology that moves with you.',
+      deliver: [
         { title: 'Technical assessment', description: 'An honest review of your current systems, risks, and options, in plain language.' },
         { title: 'Modernization roadmap', description: 'A staged plan that balances quick wins with long-term change.' },
         { title: 'Incremental rebuilds', description: 'Replacing the riskiest parts first while everything else keeps running.' },
         { title: 'Data migration', description: 'Moving records safely between old and new systems, verified at every step.' },
       ],
-      process: [
-        { title: 'Gather', description: 'Map your systems, their integrations, and the people who depend on them.' },
-        { title: 'Focus', description: 'Decide what to keep, improve, or replace, and in what order.' },
-        { title: 'Engineer', description: 'Rebuild in stages, running old and new side by side until each part is proven.' },
-        { title: 'Refine', description: 'Retire what’s no longer needed and keep the new platform healthy.' },
+    },
+    'it-consulting': {
+      name: 'IT consulting & strategy',
+      summary: 'Technical advice, audits, and digital roadmaps.',
+      metaTitle: 'IT consulting and digital strategy',
+      metaDescription:
+        'Weledi Tech provides technical advice, system audits, and digital transformation roadmaps that turn ambition into a clear plan.',
+      heroTitleLines: ['Clear advice for', 'big decisions.'],
+      heroIntro:
+        'Technology decisions are expensive to get wrong. We help you understand your options, review what you have, and build a practical roadmap from where you are to where you want to be.',
+      deliverTitleLines: ['From ambition', 'to a clear plan.'],
+      deliverIntro: 'Advice grounded in hands-on engineering experience, in plain language.',
+      deliver: [
+        { title: 'Digital strategy', description: 'A roadmap that links technology investments to your business goals.' },
+        { title: 'System audits', description: 'An honest review of your software, infrastructure, and security, with prioritized recommendations.' },
+        { title: 'Technology selection', description: 'Help choosing the right platforms and vendors, and avoiding costly lock-in.' },
+        { title: 'Project guidance', description: 'Experienced technical oversight to keep projects on track.' },
       ],
-      expect: [
-        { title: 'Business continuity', description: 'Your operations keep running while the change happens.' },
-        { title: 'Plain-language decisions', description: 'Clear options and trade-offs, so you can decide with confidence.' },
-        { title: 'Lasting maintainability', description: 'Technology your team can understand and extend long after we finish.' },
+    },
+    'maintenance-support': {
+      name: 'Maintenance & support',
+      summary: 'Fixes, updates, and help long after launch.',
+      metaTitle: 'Software maintenance and support',
+      metaDescription:
+        'Weledi Tech keeps your systems healthy after launch with fixes, updates, security patches, and support for your team.',
+      heroTitleLines: ['Launch is', 'just the start.'],
+      heroIntro:
+        'Software needs care to stay secure and useful. We keep your systems healthy with fixes, updates, and improvements, and give your team a clear place to get help.',
+      deliverTitleLines: ['Healthy systems,', 'confident teams.'],
+      deliverIntro: 'Ongoing care for the systems your business depends on.',
+      deliver: [
+        { title: 'Bug fixes', description: 'Issues investigated and resolved, with clear communication along the way.' },
+        { title: 'Updates and security', description: 'Regular updates and security patches that keep systems safe.' },
+        { title: 'Improvements', description: 'Small enhancements based on feedback, so your system keeps getting better.' },
+        { title: 'Help desk', description: 'A clear channel for your team to report problems and get answers.' },
       ],
     },
   },
@@ -265,7 +369,7 @@ export const en: Dictionary = {
       title: 'Weledi means expertise.',
       body: 'In Swahili, weledi means professional skill and mastery: the kind that comes from knowing a craft deeply. It’s the standard we hold ourselves to in every system we build.',
     },
-    servicesTitleLines: ['Four disciplines.', 'One team.'],
+    servicesTitleLines: ['Many services.', 'One team.'],
   },
 
   contact: {

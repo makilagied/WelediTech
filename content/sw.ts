@@ -5,7 +5,7 @@ export const sw: Dictionary = {
   meta: {
     siteTitle: 'Weledi Tech | Kutoka ugumu, hadi uwazi.',
     siteDescription:
-      'Weledi Tech ni mshirika wa uhandisi wa programu anayeunganisha mifumo, data na mawazo yako kuwa programu iliyo wazi, inayoaminika na iliyojengwa kuipeleka biashara yako mbele.',
+      'Weledi Tech ni mshirika wa uhandisi wa programu nchini Tanzania. Tunajenga tovuti, programu za simu na mifumo ya biashara, tunaiunganisha na malipo, USSD, SMS na mifumo ya serikali, na tunaitunza.',
     ogImage: '/og-sw.jpg',
     ogAlt: 'Weledi Tech — kutoka ugumu, hadi uwazi',
   },
@@ -23,7 +23,6 @@ export const sw: Dictionary = {
       closeMenu: 'Funga menyu',
     },
     language: { label: 'Chagua lugha' },
-    learnMore: 'Soma zaidi',
     breadcrumb: { label: 'Njia ya ukurasa', home: 'Weledi', services: 'Huduma' },
     contactCta: {
       kicker: 'UNA CHANGAMOTO AKILINI?',
@@ -33,22 +32,20 @@ export const sw: Dictionary = {
       asideLabel: 'KAZI NZURI HUANZA NA MAZUNGUMZO',
     },
     servicePage: {
-      buildKicker: 'TUNACHOJENGA',
-      processKicker: 'TUNAVYOTEKELEZA',
+      deliverKicker: 'TUNACHOTOA',
+      processKicker: 'TUNAVYOFANYA KAZI',
       processTitleLines: ['Anza kwa upana.', 'Maliza kwa usahihi.'],
       processIntro:
         'Kila mradi hufuata njia ileile inayoelekea lengo moja: kukusanya kila taarifa, kulenga yaliyo muhimu, kujenga hatua kwa hatua na kuboresha katika matumizi halisi.',
       expectKicker: 'UNACHOWEZA KUTARAJIA',
       expectTitleLines: ['Uwazi katika', 'kila hatua.'],
       expectIntro: 'Viwango tunavyoleta katika kila mradi, uwe mdogo au mkubwa.',
-      relatedKicker: 'HUDUMA ZAIDI',
-      relatedTitle: 'Gundua huduma zetu nyingine',
+      relatedTitle: 'Huduma zinazohusiana',
       ctaButton: 'Zungumza nasi kuhusu huduma hii',
     },
     footer: {
       note: 'Sehemu nyingi. Mwelekeo mmoja wazi.',
       rights: 'Haki zote zimehifadhiwa.',
-      servicesTitle: 'Huduma',
       companyTitle: 'Kampuni',
       contactTitle: 'Mawasiliano',
     },
@@ -73,13 +70,13 @@ export const sw: Dictionary = {
       imageAlt: 'Mikondo ya mwanga na data ikikutana katika nukta moja angavu',
       toplineLeft: 'WELEDI / MIFUMO',
       toplineRight: 'VYANZO VINGI · MWELEKEO MMOJA',
-      controlLabel: 'GUNDUA UWEZO WETU',
-      tabsLabel: 'Uwezo wa Weledi Tech',
+      controlLabel: 'GUNDUA TUNACHOFANYA',
+      tabsLabel: 'Makundi ya huduma za Weledi Tech',
     },
     capabilities: [
-      { label: 'Uhandisi', title: 'Mahitaji mengi. Mfumo mmoja kamili.', detail: 'Programu iliyoundwa kulingana na jinsi biashara yako inavyofanya kazi kweli.' },
-      { label: 'Majukwaa ya wingu', title: 'Miundombinu iliyotawanyika, sasa kwa mpangilio mmoja.', detail: 'Majukwaa imara, rahisi kuendesha na tayari kwa mahitaji halisi.' },
-      { label: 'Akili bandia na data', title: 'Kutoka kelele, hadi taarifa zenye maana.', detail: 'Akili bandia na data zinazolenga maamuzi muhimu zaidi.' },
+      { label: 'Jenga', title: 'Mahitaji mengi. Mfumo mmoja kamili.', detail: 'Tovuti, programu za simu na mifumo ya biashara iliyoundwa kulingana na jinsi unavyofanya kazi.' },
+      { label: 'Unganisha', title: 'Malipo, simu na mifumo ya umma, vikifanya kazi pamoja.', detail: 'Pesa kwa simu, USSD, SMS na miunganiko ya serikali, iliyofanywa kwa ustadi.' },
+      { label: 'Endeleza', title: 'Endelea kuboresha muda mrefu baada ya kuzindua.', detail: 'Data, uboreshaji wa mifumo, ushauri na msaada vinavyokufanya uendelee mbele.' },
     ],
     rail: {
       ariaLabel: 'Kutoka ugumu hadi uwazi',
@@ -89,8 +86,8 @@ export const sw: Dictionary = {
     },
     servicesSection: {
       kicker: 'TUNACHOFANYA',
-      titleLines: ['Fani nne.', 'Matokeo mamoja.'],
-      intro: 'Fikra za bidhaa, uhandisi, wingu na data vinafanya kazi kama timu moja, ili kila uamuzi uelekee matokeo yaleyale.',
+      titleLines: ['Huduma nyingi.', 'Mshirika mmoja.'],
+      intro: 'Kuanzia usanifu wa kwanza hadi mifumo inayoendesha biashara yako kila siku, tunajenga, tunaunganisha na kutunza teknolojia unayoitegemea.',
     },
     approach: {
       kicker: 'TUNAVYOFANYA KAZI',
@@ -129,125 +126,232 @@ export const sw: Dictionary = {
     },
   },
 
+  serviceGroups: {
+    build: { name: 'Jenga', intro: 'Tunasanifu na kujenga bidhaa za kidijitali ambazo wateja na timu zako wanazitumia kila siku.' },
+    connect: { name: 'Unganisha', intro: 'Tunaunganisha mifumo yako na malipo, simu, huduma za umma na wingu ambavyo Tanzania inavitegemea.' },
+    grow: { name: 'Endeleza', intro: 'Tunaboresha ulichonacho, tunapanga hatua zinazofuata na kuhakikisha kila kitu kinaendelea vizuri.' },
+  },
+
   services: {
-    'custom-software': {
-      name: 'Programu maalum',
-      summary: 'Programu za wavuti na bidhaa za kidijitali zinazounganisha michakato iliyotawanyika kuwa huduma moja iliyo wazi na inayoaminika.',
-      tags: ['Uhandisi wa bidhaa', 'Programu za wavuti'],
-      metaTitle: 'Utengenezaji wa programu maalum',
+    // ---------- Jenga ----------
+    'web-development': {
+      name: 'Tovuti na programu za wavuti',
+      summary: 'Tovuti za kampuni, lango za wateja na majukwaa ya wavuti.',
+      metaTitle: 'Utengenezaji wa tovuti na programu za wavuti',
       metaDescription:
-        'Weledi Tech husanifu na kujenga programu za wavuti na bidhaa za kidijitali zinazounganisha michakato iliyotawanyika kuwa mfumo mmoja ulio wazi na unaoaminika.',
-      heroTitleLines: ['Programu maalum,', 'kwa ajili yako.'],
+        'Weledi Tech husanifu na kujenga tovuti, lango za wateja na programu za wavuti zilizo za haraka na salama kwa biashara na taasisi nchini Tanzania.',
+      heroTitleLines: ['Tovuti zinazofanya', 'kazi kwa ajili yako.'],
       heroIntro:
-        'Programu za kawaida mara chache huendana na jinsi taasisi yako inavyofanya kazi kweli. Tunasanifu na kujenga programu za wavuti na bidhaa za kidijitali kulingana na watu wako, michakato yako na matokeo unayohitaji.',
-      buildTitleLines: ['Programu inayoendana', 'na kazi yako.'],
-      buildIntro: 'Kuanzia huduma kwa wateja hadi zana za ndani, tunajenga programu inayoondoa usumbufu badala ya kuuongeza.',
-      build: [
-        { title: 'Programu kwa wateja', description: 'Tovuti, majukwaa na programu za wavuti ambazo wateja wako wanaweza kuzitegemea, zilizoundwa kwa uwazi kwenye kifaa chochote.' },
-        { title: 'Mifumo ya ndani', description: 'Zana zinazochukua nafasi ya majedwali na kazi za mkono, zikiipa timu yako chanzo kimoja cha taarifa za uhakika.' },
-        { title: 'Dashibodi na ripoti', description: 'Mwonekano wazi wa takwimu muhimu, uliojengwa juu ya data unayoweza kuiamini.' },
-        { title: 'Muunganiko na API', description: 'Kuunganisha mifumo yako, washirika wako na watoa huduma za malipo ili taarifa zitiririke bila kuingizwa upya.' },
-      ],
-      process: [
-        { title: 'Kusanya', description: 'Tunazungumza na watakaotumia programu ili kuelewa jinsi kazi inavyofanyika leo.' },
-        { title: 'Lenga', description: 'Tunakubaliana juu ya vipaumbele na michoro ya awali kabla ya kuanza kujenga.' },
-        { title: 'Jenga', description: 'Tunajenga kwa awamu fupi, na programu inayofanya kazi unayoweza kuikagua kila hatua.' },
-        { title: 'Boresha', description: 'Tunazindua kwa umakini, kisha tunaendelea kuboresha kulingana na matumizi halisi.' },
-      ],
-      expect: [
-        { title: 'Maendeleo yanayoonekana', description: 'Programu inayofanya kazi mapema na mara kwa mara, si ukimya mrefu unaofuatwa na mshangao.' },
-        { title: 'Imejengwa kudumu', description: 'Msimbo safi, wenye maelezo, ambao timu yako inaweza kuuelewa, kuutunza na kuuendeleza.' },
-        { title: 'Usalama tangu mwanzo', description: 'Udhibiti wa ufikiaji, ulinzi wa data na uthabiti vinazingatiwa tangu usanifu wa kwanza.' },
+        'Kuanzia tovuti ya kampuni yako hadi lango za wateja na majukwaa ya mtandaoni, tunajenga huduma za wavuti zilizo za haraka, salama, rahisi kutumia na rahisi kusimamia.',
+      deliverTitleLines: ['Za haraka,', 'na za kudumu.'],
+      deliverIntro: 'Kila kitu unachohitaji ili upatikane, uaminike na utumike mtandaoni.',
+      deliver: [
+        { title: 'Tovuti za kampuni', description: 'Tovuti za kitaalamu na za haraka zinazoeleza unachofanya na kugeuza wageni kuwa wateja.' },
+        { title: 'Lango za wateja', description: 'Maeneo salama ambapo wateja wanaweza kuomba huduma, kulipa, kufuatilia maombi au kusimamia akaunti zao.' },
+        { title: 'Majukwaa ya wavuti', description: 'Masoko ya mtandaoni, mifumo ya kuweka nafasi na huduma za mtandaoni zilizojengwa kulingana na biashara yako.' },
+        { title: 'Maudhui unayoyadhibiti', description: 'Zana rahisi za kubadilisha kurasa, habari na bidhaa bila kumtegemea msanidi programu.' },
       ],
     },
-    'cloud-platforms': {
-      name: 'Majukwaa ya wingu',
-      summary: 'Misingi salama inayounganisha miundombinu yako na kurahisisha kukua, kutoa huduma mpya na kubadilika kwa kujiamini.',
-      tags: ['Usanifu wa wingu', 'Uhandisi wa majukwaa'],
-      metaTitle: 'Majukwaa na miundombinu ya wingu',
+    'mobile-app-development': {
+      name: 'Programu za simu',
+      summary: 'Programu za Android na iOS kwa wateja na timu.',
+      metaTitle: 'Utengenezaji wa programu za simu',
       metaDescription:
-        'Weledi Tech husanifu majukwaa ya wingu yaliyo salama na yanayoaminika, yanayounganisha miundombinu yako na kurahisisha kukua na kubadilika.',
-      heroTitleLines: ['Misingi ya wingu', 'unayoweza kujengea.'],
+        'Weledi Tech husanifu na kujenga programu za Android na iOS kwa wateja na timu za uwandani, zilizounganishwa na mifumo ambayo biashara yako tayari inaitumia.',
+      heroTitleLines: ['Programu za simu', 'zinazopendwa.'],
       heroIntro:
-        'Seva, huduma na mazingira yanayoongezwa moja moja huwa magumu kuendesha na kuyaamini. Tunasanifu majukwaa ya wingu yanayoyaweka kwa mpangilio mmoja: salama, yanayofuatiliwa na tayari kwa mahitaji halisi.',
-      buildTitleLines: ['Miundombinu,', 'kwa mpangilio mmoja.'],
-      buildIntro: 'Kila kitu ambacho mifumo yako inahitaji ili kufanya kazi kwa usalama, kukua bila matatizo na kubadilika bila usumbufu.',
-      build: [
-        { title: 'Usanifu wa wingu', description: 'Muundo ulio wazi wa mahali mifumo yako inapoendeshwa, inavyounganishwa na inavyokua.' },
-        { title: 'Uhamishaji', description: 'Kuhama kwa mpango kutoka seva za ndani au huduma za zamani kwenda kwenye wingu, kwa usumbufu mdogo.' },
-        { title: 'Utoaji wa kiotomatiki', description: 'Matoleo ya kiotomatiki yanayojirudia, ili kutoa mabadiliko kuwe jambo la kawaida badala ya hatari.' },
-        { title: 'Ufuatiliaji na uthabiti', description: 'Mwonekano wa jinsi mifumo yako inavyofanya kazi, pamoja na nakala rudufu na mpango wa urejeshaji kabla haujahitajika.' },
-      ],
-      process: [
-        { title: 'Kusanya', description: 'Tunakagua unachoendesha leo, gharama zake na mahali hatari zilipo.' },
-        { title: 'Lenga', description: 'Tunakubaliana juu ya usanifu lengwa na mpango wa hatua kwa hatua wa kuufikia.' },
-        { title: 'Jenga', description: 'Tunajenga jukwaa kwa awamu, tukihamisha huduma kwa usalama na kuthibitisha kila hatua.' },
-        { title: 'Boresha', description: 'Tunaboresha utendaji na gharama kadri matumizi yako yanavyoongezeka.' },
-      ],
-      expect: [
-        { title: 'Usalama kwa usanifu', description: 'Ufikiaji, usimbaji fiche na mipaka ya mtandao hupangwa tangu mwanzo.' },
-        { title: 'Gharama zinazotabirika', description: 'Miundombinu inayolingana na mahitaji halisi, na mwonekano wazi wa matumizi yako.' },
-        { title: 'Mshangao mdogo', description: 'Ufuatiliaji na tahadhari zinazoonyesha matatizo kabla wateja wako hawajayaona.' },
+        'Wateja na timu zako wako kwenye simu zao. Tunasanifu na kujenga programu za Android na iOS zilizo za haraka, zinazofanya kazi vizuri hata kwenye mitandao ya kawaida na zilizounganishwa na mifumo iliyo nyuma yake.',
+      deliverTitleLines: ['Kwa wateja wako', 'na timu yako.'],
+      deliverIntro: 'Kuanzia programu ambayo wateja wako wanaipakua hadi zana ambazo wafanyakazi wako wa uwandani wanazitegemea.',
+      deliver: [
+        { title: 'Programu kwa wateja', description: 'Programu za kuagiza, kuweka nafasi, kulipa na kujihudumia zinazowafanya wateja warudi.' },
+        { title: 'Programu za wafanyakazi', description: 'Zana za kukusanya data, mauzo, ukaguzi na usambazaji, zikiwemo za kufanya kazi bila mtandao pale ambapo mtandao ni dhaifu.' },
+        { title: 'Seva na API', description: 'Seva salama na miunganiko inayoendesha programu yako na kuiunganisha na mifumo yako iliyopo.' },
+        { title: 'Uzinduzi na masasisho', description: 'Kuchapisha kwenye maduka ya programu, kufuatilia baada ya uzinduzi na maboresho ya mara kwa mara.' },
       ],
     },
-    'applied-intelligence': {
-      name: 'Akili bandia na data',
-      summary: 'Uwezo wa akili bandia na data unaogeuza kelele kuwa taarifa zenye maana, uliojengwa kwa kazi yenye manufaa badala ya mvuto tu.',
-      tags: ['Ujumuishaji wa AI', 'Mifumo ya data'],
-      metaTitle: 'Suluhisho za akili bandia na data',
+    'custom-business-systems': {
+      name: 'Mifumo maalum ya biashara',
+      summary: 'Mifumo ya ERP, shule, hospitali, SACCOS, POS na rasilimali watu.',
+      metaTitle: 'Mifumo maalum ya biashara na usimamizi',
       metaDescription:
-        'Weledi Tech hujenga mifumo ya akili bandia na data ya vitendo inayogeuza taarifa zilizotawanyika kuwa maarifa wazi na uendeshaji wa kiotomatiki wenye manufaa.',
+        'Weledi Tech hujenga mifumo maalum ya usimamizi ikiwemo ERP, shule, hospitali, SACCOS, usimamizi wa bidhaa, POS na rasilimali watu, iliyoundwa kulingana na jinsi taasisi yako inavyofanya kazi.',
+      heroTitleLines: ['Mifumo iliyoundwa', 'kwa kazi yako.'],
+      heroIntro:
+        'Programu za kawaida zinakulazimisha kubadilisha jinsi unavyofanya kazi. Tunajenga mifumo ya usimamizi kulingana na michakato yako, kuanzia ERP na usimamizi wa bidhaa hadi mifumo ya shule, hospitali, SACCOS na rasilimali watu.',
+      deliverTitleLines: ['Mfumo mmoja.', 'Kila idara.'],
+      deliverIntro: 'Badilisha majedwali yaliyotawanyika na zana zisizounganishwa kwa chanzo kimoja cha taarifa za uhakika.',
+      deliver: [
+        { title: 'ERP na uendeshaji', description: 'Fedha, manunuzi, bidhaa na mauzo katika mfumo mmoja uliounganishwa.' },
+        { title: 'Mifumo ya sekta', description: 'Mifumo ya shule, hospitali, SACCOS na mingineyo iliyojengwa kwa jinsi sekta yako inavyofanya kazi kweli.' },
+        { title: 'POS na bidhaa', description: 'Mauzo na ufuatiliaji wa bidhaa unaofanya kila tawi liende sambamba.' },
+        { title: 'Rasilimali watu na mishahara', description: 'Kumbukumbu za wafanyakazi, likizo na mishahara kwa idhini zilizo wazi.' },
+      ],
+    },
+    'ui-ux-design': {
+      name: 'Usanifu wa UI/UX',
+      summary: 'Utafiti, mifano na miundo ambayo watu wanaifurahia.',
+      metaTitle: 'Usanifu wa UI/UX',
+      metaDescription:
+        'Weledi Tech husanifu bidhaa za kidijitali zilizo wazi na zinazofikika kwa wote, kuanzia utafiti wa watumiaji na mifano hadi miundo kamili na mifumo ya usanifu.',
+      heroTitleLines: ['Usanifu unaofanya', 'mambo yawe rahisi.'],
+      heroIntro:
+        'Usanifu mzuri hugeuza michakato migumu kuwa huduma ambazo watu wanazielewa kwa haraka. Tunatafiti, tunatengeneza mifano na kusanifu miundo iliyo wazi, inayofikika kwa wote na tayari kujengwa.',
+      deliverTitleLines: ['Wazi kwa watumiaji.', 'Tayari kwa wahandisi.'],
+      deliverIntro: 'Kazi ya usanifu inayotokana na watumiaji halisi na inayoendana na jinsi bidhaa itakavyojengwa.',
+      deliver: [
+        { title: 'Utafiti wa watumiaji', description: 'Mazungumzo na majaribio na watu unaowahudumia, ili maamuzi yatokane na ushahidi.' },
+        { title: 'Mifano', description: 'Miundo inayobofyeka unayoweza kujaribu na kuiboresha kabla ya kujenga chochote.' },
+        { title: 'Usanifu wa miundo', description: 'Kurasa za wavuti na simu zilizokamilika zinazoakisi chapa yako na zinazofaa kwa kila mtu.' },
+        { title: 'Mifumo ya usanifu', description: 'Vipengele na miongozo inayotumika tena ili kila bidhaa iwe na mwonekano mmoja.' },
+      ],
+    },
+
+    // ---------- Unganisha ----------
+    'payment-integration': {
+      name: 'Miunganiko ya malipo',
+      summary: 'Pesa kwa simu, benki, kadi na malipo ya GePG.',
+      metaTitle: 'Miunganiko ya malipo: pesa kwa simu, benki, kadi na GePG',
+      metaDescription:
+        'Weledi Tech huunganisha mifumo yako na pesa kwa simu, API za benki, malipo ya kadi na GePG, kwa miamala salama inayofuatilika na ulinganishaji safi wa hesabu.',
+      heroTitleLines: ['Njia zote za kulipa,', 'mahali pamoja.'],
+      heroIntro:
+        'Wateja wako hulipa kwa pesa kwa simu, uhamisho wa benki na kadi, na malipo ya serikali hupitia GePG. Tunayaunganisha na mifumo yako kwa miamala salama inayofuatilika na ulinganishaji safi wa hesabu.',
+      deliverTitleLines: ['Pokea malipo.', 'Hesabu zikae sawa.'],
+      deliverIntro: 'Makusanyo na malipo yaliyounganishwa kuanzia mteja anapolipa hadi kwenye vitabu vyako vya hesabu.',
+      deliver: [
+        { title: 'Pesa kwa simu', description: 'Pokea malipo na tuma malipo kupitia pochi za pesa kwa simu.' },
+        { title: 'Benki na kadi', description: 'Miunganiko ya API za benki na malipo ya kadi kwa miamala ya mtandaoni na ana kwa ana.' },
+        { title: 'Muunganiko wa GePG', description: 'Malipo ya bili za serikali kupitia Mfumo wa Kielektroniki wa Malipo ya Serikali (GePG).' },
+        { title: 'Ulinganishaji wa hesabu', description: 'Kulinganisha miamala na ankara kiotomatiki, pamoja na ripoti zilizo wazi kwa idara ya fedha.' },
+      ],
+    },
+    'ussd-sms': {
+      name: 'Suluhisho za USSD na SMS',
+      summary: 'Menyu za USSD na huduma za SMS kwa kila simu.',
+      metaTitle: 'Suluhisho za USSD na SMS',
+      metaDescription:
+        'Weledi Tech hujenga menyu za USSD, SMS za jumla na huduma za SMS zinazowafikia wateja kwenye simu yoyote, iwe na intaneti au bila.',
+      heroTitleLines: ['Huduma kwa', 'kila simu.'],
+      heroIntro:
+        'Si kila mteja ana simu janja au data. USSD na SMS humfikia kila mtu. Tunajenga menyu, taarifa na huduma za SMS za pande mbili zilizounganishwa moja kwa moja na mifumo yako.',
+      deliverTitleLines: ['Menyu rahisi.', 'Ufikiaji mkubwa.'],
+      deliverIntro: 'Njia zinazofanya kazi kwenye simu za kawaida, popote penye mtandao.',
+      deliver: [
+        { title: 'Programu za USSD', description: 'Huduma za menyu za kuangalia salio, kulipa, kujisajili na kuwasilisha maombi.' },
+        { title: 'SMS za jumla', description: 'Ujumbe wa uhakika kwa tahadhari, vikumbusho na kampeni, pamoja na ripoti za kufika kwa ujumbe.' },
+        { title: 'SMS za pande mbili', description: 'Huduma za maneno maalum na majibu zinazowawezesha wateja kuwasiliana kwa ujumbe.' },
+        { title: 'Muunganiko wa mifumo', description: 'USSD na SMS zilizounganishwa na kanzidata zako, malipo na kanuni za biashara yako.' },
+      ],
+    },
+    'government-integrations': {
+      name: 'Miunganiko ya mifumo ya serikali',
+      summary: 'Kuunganisha na mifumo ya umma kama TRA na NIDA.',
+      metaTitle: 'Miunganiko ya mifumo ya serikali',
+      metaDescription:
+        'Weledi Tech huunganisha mifumo yako na majukwaa ya umma kama mashine za kodi za TRA (EFD/VFD) na uthibitishaji wa utambulisho wa NIDA, ili uzingatiaji wa taratibu uwe sehemu ya kazi yako.',
+      heroTitleLines: ['Taratibu zote,', 'ndani ya mfumo.'],
+      heroIntro:
+        'Kufanya kazi na mifumo ya umma ni sehemu ya kufanya biashara. Tunaunganisha programu yako na majukwaa kama mashine za kodi za TRA (EFD/VFD) na uthibitishaji wa utambulisho wa NIDA, ili uzingatiaji wa taratibu ufanyike kiotomatiki.',
+      deliverTitleLines: ['Mifumo ya umma,', 'imeunganishwa vizuri.'],
+      deliverIntro: 'Miunganiko iliyoundwa kulingana na mahitaji rasmi na kujaribiwa kwa hali halisi.',
+      deliver: [
+        { title: 'Kodi na mashine za EFD/VFD', description: 'Unganisha mauzo na bili na mahitaji ya TRA EFD/VFD, ili risiti ziwe sahihi tangu mwanzo.' },
+        { title: 'Uthibitishaji wa utambulisho', description: 'Thibitisha wateja na wafanyakazi kupitia huduma za kitambulisho cha taifa kama NIDA.' },
+        { title: 'Malipo ya serikali', description: 'Bili na malipo yaliyounganishwa na GePG.' },
+        { title: 'Ripoti', description: 'Ubadilishanaji sahihi wa data na ripoti kwa mamlaka unazofanya nazo kazi.' },
+      ],
+    },
+    'cloud-devops': {
+      name: 'Wingu na DevOps',
+      summary: 'Uhifadhi salama, utoaji, ufuatiliaji na nakala rudufu.',
+      metaTitle: 'Uhifadhi wa wingu na DevOps',
+      metaDescription:
+        'Weledi Tech huandaa na kuendesha uhifadhi salama wa wingu, utoaji wa matoleo kiotomatiki, ufuatiliaji na nakala rudufu, ili mifumo yako ibaki ya haraka na ipatikane.',
+      heroTitleLines: ['Daima mtandaoni.', 'Daima tayari.'],
+      heroIntro:
+        'Programu nzuri inahitaji makazi imara. Tunaandaa uhifadhi salama, tunaweka utoaji wa matoleo kiotomatiki na kufuatilia mifumo yako, ili ibaki ya haraka, ipatikane na ilindwe.',
+      deliverTitleLines: ['Misingi imara.', 'Mshangao mdogo.'],
+      deliverIntro: 'Majukwaa na taratibu zinazoweka mifumo yako salama, ya haraka na inayoweza kurejeshwa.',
+      deliver: [
+        { title: 'Uhifadhi wa wingu', description: 'Uhifadhi salama unaolingana na mahitaji kwa tovuti, programu na mifumo ya biashara.' },
+        { title: 'Utoaji wa kiotomatiki', description: 'Njia za kutoa masasisho kwa usalama na kwa kujirudia, bila huduma kukatika.' },
+        { title: 'Ufuatiliaji na tahadhari', description: 'Mwonekano wa utendaji na hitilafu, pamoja na tahadhari kabla watumiaji hawajagundua.' },
+        { title: 'Nakala rudufu na urejeshaji', description: 'Nakala rudufu za mara kwa mara na mpango uliojaribiwa wa kurejesha huduma haraka.' },
+      ],
+    },
+
+    // ---------- Endeleza ----------
+    'ai-data-analytics': {
+      name: 'Akili bandia, data na uchambuzi',
+      summary: 'Dashibodi, ripoti, uendeshaji wa kiotomatiki na wasaidizi wa AI.',
+      metaTitle: 'Suluhisho za akili bandia, data na uchambuzi',
+      metaDescription:
+        'Weledi Tech hugeuza data yako kuwa dashibodi, ripoti, uendeshaji wa kiotomatiki na wasaidizi wa AI wanaosaidia kufanya maamuzi bora.',
       heroTitleLines: ['Kelele nyingi,', 'maana iliyo wazi.'],
       heroIntro:
-        'Taasisi nyingi zina data nyingi kuliko maarifa. Tunajenga mifumo ya akili bandia na data ya vitendo inayounganisha taarifa zilizotawanyika na kuzigeuza kuwa maamuzi, uendeshaji wa kiotomatiki na majibu ambayo watu wanaweza kuyatumia.',
-      buildTitleLines: ['AI ya vitendo,', 'kutoka data yako.'],
-      buildIntro: 'Uwezo unaofanya taarifa ngumu kuwa na manufaa, unaochaguliwa kulingana na tatizo badala ya mvuto wa teknolojia.',
-      build: [
+        'Taasisi nyingi zina data nyingi kuliko maarifa. Tunaunganisha taarifa zako na kuzigeuza kuwa dashibodi, ripoti, uendeshaji wa kiotomatiki na wasaidizi wa AI ambao watu wanawatumia kweli.',
+      deliverTitleLines: ['AI ya vitendo,', 'kutoka data yako.'],
+      deliverIntro: 'Uwezo unaochaguliwa kulingana na tatizo, si mvuto wa teknolojia.',
+      deliver: [
+        { title: 'Dashibodi na ripoti', description: 'Mwonekano wazi na wa sasa wa takwimu zinazoendesha biashara yako.' },
         { title: 'Misingi ya data', description: 'Mifumo inayokusanya data iliyotawanyika mahali pamoja, ikiwa safi na tayari kutumika.' },
-        { title: 'Maarifa na ripoti', description: 'Uchambuzi na dashibodi zinazoonyesha kinachoendelea na kwa nini.' },
-        { title: 'Uendeshaji wa kiotomatiki', description: 'Akili bandia inayoshughulikia kazi zinazojirudia, kama kupanga nyaraka, kujibu maswali ya kawaida au kubaini mambo yasiyo ya kawaida.' },
-        { title: 'Wasaidizi wa AI', description: 'Wasaidizi wanaotegemea taarifa zako mwenyewe, waliojengwa kwa mipaka iliyo wazi na usimamizi wa binadamu.' },
-      ],
-      process: [
-        { title: 'Kusanya', description: 'Tunatambua maamuzi na kazi ambazo taarifa bora zitaleta tofauti kubwa zaidi.' },
-        { title: 'Lenga', description: 'Tunakagua data uliyonayo, tunachagua mbinu sahihi na kuweka vipimo vya mafanikio.' },
-        { title: 'Jenga', description: 'Tunajenga, tunajaribu kwa mifano halisi na kuunganisha na zana ambazo watu tayari wanazitumia.' },
-        { title: 'Boresha', description: 'Tunafuatilia usahihi katika matumizi na kuendelea kuboresha kadri data na mahitaji yanavyobadilika.' },
-      ],
-      expect: [
-        { title: 'Manufaa kuliko mvuto', description: 'Tunaanza na tatizo, si teknolojia, na tunasema wazi pale akili bandia isipokuwa jibu.' },
-        { title: 'Binadamu katika mchakato', description: 'Ukaguzi wa wazi pale busara inapohitajika, ili uendeshaji wa kiotomatiki usaidie watu badala ya kuwashangaza.' },
-        { title: 'Matumizi ya data kwa uwajibikaji', description: 'Faragha na ulinzi wa data huzingatiwa katika kila hatua.' },
+        { title: 'Uendeshaji wa kiotomatiki', description: 'Michakato inayoshughulikia kazi zinazojirudia kama kuingiza data, kulinganisha na kutuma taarifa.' },
+        { title: 'Wasaidizi wa AI', description: 'Wasaidizi wanaotegemea taarifa zako mwenyewe, wenye mipaka iliyo wazi na usimamizi wa binadamu.' },
       ],
     },
-    modernization: {
+    'system-modernization': {
       name: 'Uboreshaji wa mifumo',
-      summary: 'Njia iliyo wazi kutoka mifumo ya zamani iliyochanganyika hadi teknolojia rahisi kutunza, bila kuathiri mwendelezo wa biashara.',
-      tags: ['Usasishaji wa mifumo', 'Mwongozo wa kiufundi'],
+      summary: 'Boresha mifumo ya zamani bila kuvuruga kazi.',
       metaTitle: 'Uboreshaji wa mifumo ya zamani',
       metaDescription:
-        'Weledi Tech husaidia taasisi kuhama kutoka mifumo ya zamani iliyochanganyika hadi teknolojia ya kisasa iliyo rahisi kutunza, bila kuvuruga biashara.',
+        'Weledi Tech husaidia taasisi kuhama kutoka mifumo ya zamani hadi teknolojia ya kisasa iliyo rahisi kutunza, hatua kwa hatua na bila kuvuruga shughuli.',
       heroTitleLines: ['Mifumo ya zamani,', 'njia mpya iliyo wazi.'],
       heroIntro:
         'Mifumo ya zamani hupunguza kasi ya timu, lakini kuibadilisha yote kwa mara moja ni hatari. Tunachambua ulichonacho, tunaamua cha kubakiza na tunakuhamisha hatua kwa hatua hadi teknolojia iliyo rahisi kuendesha na kubadilisha.',
-      buildTitleLines: ['Kuboresha bila', 'kuvuruga.'],
-      buildIntro: 'Njia ya hatua kwa hatua kutoka mifumo inayokurudisha nyuma hadi teknolojia inayokwenda nawe.',
-      build: [
+      deliverTitleLines: ['Kuboresha bila', 'kuvuruga.'],
+      deliverIntro: 'Njia ya awamu kutoka mifumo inayokurudisha nyuma hadi teknolojia inayokwenda nawe.',
+      deliver: [
         { title: 'Tathmini ya kiufundi', description: 'Uchambuzi wa kweli wa mifumo yako ya sasa, hatari na chaguo zilizopo, kwa lugha rahisi.' },
         { title: 'Ramani ya uboreshaji', description: 'Mpango wa awamu unaosawazisha mafanikio ya haraka na mabadiliko ya muda mrefu.' },
         { title: 'Kujenga upya kwa awamu', description: 'Kubadilisha sehemu zenye hatari zaidi kwanza huku kila kitu kingine kikiendelea kufanya kazi.' },
         { title: 'Uhamishaji wa data', description: 'Kuhamisha kumbukumbu kwa usalama kati ya mifumo ya zamani na mipya, zikithibitishwa kila hatua.' },
       ],
-      process: [
-        { title: 'Kusanya', description: 'Tunachambua mifumo yako, miunganiko yake na watu wanaoitegemea.' },
-        { title: 'Lenga', description: 'Tunaamua cha kubakiza, kuboresha au kubadilisha, na kwa mpangilio gani.' },
-        { title: 'Jenga', description: 'Tunajenga upya kwa awamu, tukiendesha mfumo wa zamani na mpya sambamba hadi kila sehemu ithibitishwe.' },
-        { title: 'Boresha', description: 'Tunaondoa kisichohitajika tena na kuweka jukwaa jipya katika hali nzuri.' },
+    },
+    'it-consulting': {
+      name: 'Ushauri wa TEHAMA na mikakati',
+      summary: 'Ushauri wa kiufundi, ukaguzi na ramani za kidijitali.',
+      metaTitle: 'Ushauri wa TEHAMA na mikakati ya kidijitali',
+      metaDescription:
+        'Weledi Tech hutoa ushauri wa kiufundi, ukaguzi wa mifumo na ramani za mabadiliko ya kidijitali zinazogeuza malengo kuwa mpango ulio wazi.',
+      heroTitleLines: ['Ushauri wazi kwa', 'maamuzi makubwa.'],
+      heroIntro:
+        'Maamuzi ya teknolojia ni ghali yakikosewa. Tunakusaidia kuelewa chaguo zako, kukagua ulichonacho na kujenga ramani ya vitendo kutoka ulipo hadi unapotaka kufika.',
+      deliverTitleLines: ['Kutoka malengo', 'hadi mpango wazi.'],
+      deliverIntro: 'Ushauri unaotokana na uzoefu wa uhandisi wa vitendo, kwa lugha rahisi.',
+      deliver: [
+        { title: 'Mkakati wa kidijitali', description: 'Ramani inayounganisha uwekezaji wa teknolojia na malengo ya biashara yako.' },
+        { title: 'Ukaguzi wa mifumo', description: 'Tathmini ya kweli ya programu, miundombinu na usalama wako, pamoja na mapendekezo kwa vipaumbele.' },
+        { title: 'Uchaguzi wa teknolojia', description: 'Msaada wa kuchagua majukwaa na wauzaji sahihi, na kuepuka kufungwa kwa gharama kubwa.' },
+        { title: 'Usimamizi wa miradi', description: 'Usimamizi wa kiufundi wenye uzoefu ili miradi ibaki kwenye mstari.' },
       ],
-      expect: [
-        { title: 'Mwendelezo wa biashara', description: 'Shughuli zako zinaendelea wakati mabadiliko yanafanyika.' },
-        { title: 'Maamuzi kwa lugha rahisi', description: 'Chaguo na athari zake zilizo wazi, ili uamue kwa kujiamini.' },
-        { title: 'Urahisi wa kutunza', description: 'Teknolojia ambayo timu yako inaweza kuielewa na kuiendeleza muda mrefu baada ya sisi kumaliza.' },
+    },
+    'maintenance-support': {
+      name: 'Matengenezo na msaada',
+      summary: 'Marekebisho, masasisho na msaada baada ya uzinduzi.',
+      metaTitle: 'Matengenezo na msaada wa programu',
+      metaDescription:
+        'Weledi Tech huweka mifumo yako katika hali nzuri baada ya uzinduzi kwa marekebisho, masasisho, viraka vya usalama na msaada kwa timu yako.',
+      heroTitleLines: ['Uzinduzi ni', 'mwanzo tu.'],
+      heroIntro:
+        'Programu inahitaji uangalizi ili ibaki salama na yenye manufaa. Tunaweka mifumo yako katika hali nzuri kwa marekebisho, masasisho na maboresho, na kuipa timu yako mahali pa wazi pa kupata msaada.',
+      deliverTitleLines: ['Mifumo imara,', 'timu zinazojiamini.'],
+      deliverIntro: 'Uangalizi endelevu kwa mifumo ambayo biashara yako inaitegemea.',
+      deliver: [
+        { title: 'Marekebisho ya hitilafu', description: 'Matatizo yanachunguzwa na kutatuliwa, kwa mawasiliano ya wazi kila hatua.' },
+        { title: 'Masasisho na usalama', description: 'Masasisho ya mara kwa mara na viraka vya usalama vinavyolinda mifumo.' },
+        { title: 'Maboresho', description: 'Maboresho madogo kulingana na maoni, ili mfumo wako uendelee kuwa bora.' },
+        { title: 'Dawati la msaada', description: 'Njia ya wazi kwa timu yako kuripoti matatizo na kupata majibu.' },
       ],
     },
   },
@@ -266,7 +370,7 @@ export const sw: Dictionary = {
       title: 'Weledi ni umahiri.',
       body: 'Weledi ni neno la Kiswahili linalomaanisha ujuzi na umahiri wa kitaaluma unaotokana na kuijua kazi kwa kina. Hicho ndicho kiwango tunachojiwekea katika kila mfumo tunaoujenga.',
     },
-    servicesTitleLines: ['Fani nne.', 'Timu moja.'],
+    servicesTitleLines: ['Huduma nyingi.', 'Timu moja.'],
   },
 
   contact: {

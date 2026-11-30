@@ -35,7 +35,9 @@ There is no lint script and no test setup. `next.config.mjs` sets `typescript.ig
 
 - **All copy** lives in `content/en.ts` and `content/sw.ts`, typed by `Dictionary` in `content/types.ts`. TypeScript forces both languages to have the same keys. Components read text with `getDictionary(locale)`; never hard-code copy in components.
 - **Swahili review:** the Swahili copy is a draft awaiting native-speaker review.
-- **Services:** service slugs are `serviceSlugs` in `content/types.ts`. Their icons are in `components/service-icons.ts`.
+- **Service catalogue:** `serviceGroups` in `content/types.ts` defines three groups (Build / Connect / Grow) of four services. That order drives the home services section, footer columns, contact-form dropdown, sitemap and the structured-data offer catalogue. Each service has its own page at `/services/<slug>`.
+- **Adding a service:** add its slug to a group, add its copy to both dictionaries (TypeScript flags any that are missing), and add an icon in `components/service-icons.ts`.
+- **What's unique per service page:** only the hero and the "what we deliver" cards. The process, standards and call to action are shared.
 - **Company facts** live in `lib/site.ts`: email, phone, WhatsApp, address, social profiles and country served. A `null` or empty value is simply not rendered. The header, footer, contact page and structured data all read from here, so don't hard-code contact details anywhere else.
 
 ### Links and page frame

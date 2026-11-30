@@ -1,4 +1,4 @@
-import { getDictionary, type ServiceSlug } from '@/content'
+import { getDictionary, serviceGroups, type ServiceSlug } from '@/content'
 import { localePath, type Locale } from '@/lib/i18n'
 import { absoluteUrl, site } from '@/lib/site'
 
@@ -6,7 +6,8 @@ const organizationId = `${site.url}/#organization`
 
 /** schema.org Organization, rendered on every page. Optional facts appear once set in lib/site.ts. */
 export function organizationJsonLd(locale: Locale) {
-  const { meta } = getDictionary(locale)
+  const dict = getDictionary(locale)
+  const { meta } = dict
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -37,6 +38,22 @@ export function organizationJsonLd(locale: Locale) {
       email: site.email,
       availableLanguage: ['English', 'Swahili'],
       ...(site.phone ? { telephone: site.phone } : {}),
+    },
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: dict.common.nav.services,
+      itemListElement: serviceGroups.map((group) => ({
+        '@type': 'OfferCatalog',
+        name: dict.serviceGroups[group.id].name,
+        itemListElement: group.services.map((slug) => ({
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: dict.services[slug].name,
+            url: absoluteUrl(localePath(locale, `/services/${slug}`)),
+          },
+        })),
+      })),
     },
   }
 }

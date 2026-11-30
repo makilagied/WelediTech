@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
-import { serviceIcons } from '@/components/service-icons'
-import { getDictionary, serviceSlugs } from '@/content'
+import { serviceGroupIcons } from '@/components/service-icons'
+import { getDictionary, serviceGroups } from '@/content'
 import type { TitleLines } from '@/content/types'
 import { localePath, type Locale } from '@/lib/i18n'
 
-/** The four service cards, each linking to its own page. */
+/** Services in three groups (Build / Connect / Grow); every service links to its own page. */
 export function ServicesSection({ locale, id, kicker, titleLines, intro }: { locale: Locale; id: string; kicker: string; titleLines: TitleLines; intro: string }) {
   const dict = getDictionary(locale)
 
@@ -18,17 +18,25 @@ export function ServicesSection({ locale, id, kicker, titleLines, intro }: { loc
         </div>
         <p>{intro}</p>
       </div>
-      <div className="service-grid">
-        {serviceSlugs.map((slug, index) => {
-          const service = dict.services[slug]
-          const Icon = serviceIcons[slug]
+      <div className="service-groups">
+        {serviceGroups.map((group, index) => {
+          const Icon = serviceGroupIcons[group.id]
+          const groupCopy = dict.serviceGroups[group.id]
           return (
-            <article className="service-card" key={slug}>
+            <article className="service-group" key={group.id} id={`${id}-${group.id}`} aria-labelledby={`${id}-${group.id}-title`}>
               <div className="service-card-top"><span className="service-icon"><Icon aria-hidden="true" /></span><span className="service-number">0{index + 1}</span></div>
-              <h3><Link className="card-link" href={localePath(locale, `/services/${slug}`)}>{service.name}</Link></h3>
-              <p>{service.summary}</p>
-              <div className="service-tags">{service.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-              <span className="card-more" aria-hidden="true">{dict.common.learnMore} <ArrowUpRight /></span>
+              <h3 id={`${id}-${group.id}-title`}>{groupCopy.name}</h3>
+              <p className="service-group-intro">{groupCopy.intro}</p>
+              <ul className="service-links">
+                {group.services.map((slug) => (
+                  <li key={slug}>
+                    <Link className="service-link" href={localePath(locale, `/services/${slug}`)}>
+                      <span className="service-link-text"><strong>{dict.services[slug].name}</strong><span>{dict.services[slug].summary}</span></span>
+                      <ArrowUpRight className="service-link-arrow" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </article>
           )
         })}

@@ -1,5 +1,21 @@
-export const serviceSlugs = ['custom-software', 'cloud-platforms', 'applied-intelligence', 'modernization'] as const
-export type ServiceSlug = (typeof serviceSlugs)[number]
+/**
+ * The service catalogue: three groups of four. Order here is the order everywhere
+ * (home section, footer, contact form, sitemap). Copy for each lives in the dictionaries.
+ */
+export const serviceGroups = [
+  { id: 'build', services: ['web-development', 'mobile-app-development', 'custom-business-systems', 'ui-ux-design'] },
+  { id: 'connect', services: ['payment-integration', 'ussd-sms', 'government-integrations', 'cloud-devops'] },
+  { id: 'grow', services: ['ai-data-analytics', 'system-modernization', 'it-consulting', 'maintenance-support'] },
+] as const
+
+export type ServiceGroupId = (typeof serviceGroups)[number]['id']
+export type ServiceSlug = (typeof serviceGroups)[number]['services'][number]
+
+export const serviceSlugs: readonly ServiceSlug[] = serviceGroups.flatMap((group) => group.services)
+
+export function serviceGroupOf(slug: ServiceSlug): (typeof serviceGroups)[number] {
+  return serviceGroups.find((group) => (group.services as readonly ServiceSlug[]).includes(slug))!
+}
 
 /** Two-line headings: the second line is rendered in the brand blue. */
 export type TitleLines = readonly [string, string]
@@ -7,17 +23,15 @@ export type Item = { title: string; description: string }
 
 export type ServiceContent = {
   name: string
+  /** One line shown in lists (home section, related services). */
   summary: string
-  tags: readonly [string, string]
   metaTitle: string
   metaDescription: string
   heroTitleLines: TitleLines
   heroIntro: string
-  buildTitleLines: TitleLines
-  buildIntro: string
-  build: readonly Item[]
-  process: readonly Item[]
-  expect: readonly Item[]
+  deliverTitleLines: TitleLines
+  deliverIntro: string
+  deliver: readonly Item[]
 }
 
 export type Dictionary = {
@@ -26,22 +40,20 @@ export type Dictionary = {
     skipToContent: string
     nav: { label: string; home: string; services: string; approach: string; about: string; cta: string; openMenu: string; closeMenu: string }
     language: { label: string }
-    learnMore: string
     breadcrumb: { label: string; home: string; services: string }
     contactCta: { kicker: string; titleLines: TitleLines; body: string; button: string; asideLabel: string }
     servicePage: {
-      buildKicker: string
+      deliverKicker: string
       processKicker: string
       processTitleLines: TitleLines
       processIntro: string
       expectKicker: string
       expectTitleLines: TitleLines
       expectIntro: string
-      relatedKicker: string
       relatedTitle: string
       ctaButton: string
     }
-    footer: { note: string; rights: string; servicesTitle: string; companyTitle: string; contactTitle: string }
+    footer: { note: string; rights: string; companyTitle: string; contactTitle: string }
     notFound: { metaTitle: string; title: string; body: string; home: string; contact: string }
   }
   home: {
@@ -58,6 +70,7 @@ export type Dictionary = {
     work: { kicker: string; title: string; intro: string; link: string; indexLabel: string; themes: readonly Item[] }
     principles: { kicker: string; titleLines: TitleLines; intro: string; items: readonly Item[] }
   }
+  serviceGroups: Record<ServiceGroupId, { name: string; intro: string }>
   services: Record<ServiceSlug, ServiceContent>
   about: {
     metaTitle: string

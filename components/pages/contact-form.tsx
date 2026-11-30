@@ -4,9 +4,12 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { ArrowUpRight, MessageCircle } from 'lucide-react'
 import type { Dictionary } from '@/content/types'
 
+type Service = { slug: string; name: string }
+
 type Props = {
   labels: Dictionary['contact']['form']
-  services: { slug: string; name: string }[]
+  /** Services grouped as on the site (Build / Connect / Grow), shown as <optgroup>s. */
+  groups: { name: string; services: Service[] }[]
   email: string
   /** wa.me number; the WhatsApp button only appears when this is set in lib/site.ts. */
   whatsapp: string | null
@@ -16,17 +19,18 @@ type Props = {
  * Enquiry form without a backend: it composes the message and hands it to the visitor's
  * email app (or WhatsApp). Swap handleSubmit for a server action once a mail service is chosen.
  */
-export function ContactForm({ labels, services, email, whatsapp }: Props) {
+export function ContactForm({ labels, groups, email, whatsapp }: Props) {
   const [sent, setSent] = useState(false)
   const serviceSelect = useRef<HTMLSelectElement>(null)
+  const services = groups.flatMap((group) => group.services)
 
   // Service pages link here with ?service=<slug>; preselect it.
   useEffect(() => {
     const requested = new URLSearchParams(window.location.search).get('service')
-    if (requested && serviceSelect.current && services.some((service) => service.slug === requested)) {
+    if (requested && serviceSelect.current && groups.some((group) => group.services.some((service) => service.slug === requested))) {
       serviceSelect.current.value = requested
     }
-  }, [services])
+  }, [groups])
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -78,7 +82,11 @@ export function ContactForm({ labels, services, email, whatsapp }: Props) {
           <span>{labels.service}</span>
           <select name="service" ref={serviceSelect} defaultValue="">
             <option value="" disabled>{labels.servicePlaceholder}</option>
-            {services.map((service) => <option key={service.slug} value={service.slug}>{service.name}</option>)}
+            {groups.map((group) => (
+              <optgroup key={group.name} label={group.name}>
+                {group.services.map((service) => <option key={service.slug} value={service.slug}>{service.name}</option>)}
+              </optgroup>
+            ))}
             <option value="other">{labels.other}</option>
           </select>
         </label>

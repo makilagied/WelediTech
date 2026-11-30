@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { WelediLogo } from '@/components/weledi-logo'
 import { LanguageSwitch } from '@/components/site/language-switch'
-import { getDictionary, serviceSlugs } from '@/content'
+import { getDictionary, serviceGroups } from '@/content'
 import { localePath, type Locale } from '@/lib/i18n'
 import { site, telHref, whatsappHref } from '@/lib/site'
 
@@ -17,14 +17,16 @@ export function SiteFooter({ locale, languageHrefs }: { locale: Locale; language
           <p className="footer-note">{footer.note}</p>
         </div>
         <div className="footer-cols">
-          <div>
-            <h2 className="footer-title">{footer.servicesTitle}</h2>
-            <ul>
-              {serviceSlugs.map((slug) => (
-                <li key={slug}><Link href={localePath(locale, `/services/${slug}`)}>{dict.services[slug].name}</Link></li>
-              ))}
-            </ul>
-          </div>
+          {serviceGroups.map((group) => (
+            <div key={group.id}>
+              <h2 className="footer-title">{dict.serviceGroups[group.id].name}</h2>
+              <ul>
+                {group.services.map((slug) => (
+                  <li key={slug}><Link href={localePath(locale, `/services/${slug}`)}>{dict.services[slug].name}</Link></li>
+                ))}
+              </ul>
+            </div>
+          ))}
           <div>
             <h2 className="footer-title">{footer.companyTitle}</h2>
             <ul>

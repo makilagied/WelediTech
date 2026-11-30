@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { ContactForm } from '@/components/pages/contact-form'
 import { PageHero } from '@/components/site/page-hero'
 import { SiteShell } from '@/components/site/site-shell'
-import { getDictionary, serviceSlugs } from '@/content'
+import { getDictionary, serviceGroups } from '@/content'
 import { localePath, type Locale } from '@/lib/i18n'
 import { pageMetadata } from '@/lib/metadata'
 import { site, telHref, whatsappHref } from '@/lib/site'
@@ -15,7 +15,10 @@ export function contactMetadata(locale: Locale): Metadata {
 export function ContactPage({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale)
   const { contact } = dict
-  const services = serviceSlugs.map((slug) => ({ slug, name: dict.services[slug].name }))
+  const groups = serviceGroups.map((group) => ({
+    name: dict.serviceGroups[group.id].name,
+    services: group.services.map((slug) => ({ slug, name: dict.services[slug].name })),
+  }))
 
   return (
     <SiteShell locale={locale} path="/contact">
@@ -27,7 +30,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
       />
 
       <section className="contact-page" aria-label={contact.form.title}>
-        <ContactForm labels={contact.form} services={services} email={site.email} whatsapp={site.whatsapp} />
+        <ContactForm labels={contact.form} groups={groups} email={site.email} whatsapp={site.whatsapp} />
 
         <aside className="contact-details" aria-labelledby="contact-details-title">
           <h2 id="contact-details-title">{contact.details.title}</h2>

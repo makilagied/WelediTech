@@ -175,14 +175,30 @@ button.button-primary { border: 0; cursor: pointer; }
 .lang-switch a:hover { color: var(--blue); }
 .lang-switch a[aria-current="true"], .lang-switch a[aria-current="true"]:hover { background: var(--ink); color: #fff; }
 
-/* Service cards link to their pages (whole card is clickable) */
+/* Services grouped as Build / Connect / Grow; subgrid keeps heading, intro and list aligned across columns */
 .service-card { position: relative; }
-.card-link::after { position: absolute; inset: 0; content: ''; }
-.card-link:focus-visible { outline: none; }
-.card-link:focus-visible::after { outline: 2px solid var(--blue); outline-offset: 4px; }
-.card-more { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--blue); font-size: 12px; font-weight: 600; }
-.card-more svg { width: 13px; height: 13px; transition: transform .25s ease; }
-.service-card:hover .card-more svg { transform: translate(3px,-3px); }
+.service-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto auto auto 1fr; border-top: 1px solid #171d2a1d; border-bottom: 1px solid #171d2a1d; }
+.service-group { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; padding: 24px 26px 14px; border-right: 1px solid #171d2a1d; transition: opacity .55s ease, transform .55s ease; }
+.service-group:first-child { padding-left: 0; }
+.service-group:last-child { padding-right: 0; border-right: 0; }
+.service-group h3 { margin: 26px 0 8px; font-size: 24px; font-weight: 560; letter-spacing: -.045em; }
+.service-group-intro { margin: 0 0 18px; color: #657080; font-size: 14px; line-height: 1.7; }
+.service-links { margin: 0; padding: 0; list-style: none; border-top: 1px solid #171d2a14; }
+.service-links li + li { border-top: 1px solid #171d2a14; }
+.service-link { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 14px; padding: 15px 0; }
+.service-link-text { display: grid; gap: 3px; }
+.service-link-text strong { color: var(--ink); font-size: 15px; font-weight: 600; letter-spacing: -.02em; transition: color .2s ease; }
+.service-link-text span { color: #717c8a; font-size: 13px; line-height: 1.5; }
+.service-link-arrow { width: 15px; color: #9aa3b1; transition: transform .25s ease, color .25s ease; }
+.service-link:hover strong { color: var(--blue); }
+.service-link:hover .service-link-arrow { color: var(--blue); transform: translate(3px, -3px); }
+.motion-ready .scroll-reveal:not(.is-visible) .service-group { opacity: 0; transform: translateY(12px); }
+.motion-ready .scroll-reveal.is-visible .service-group:nth-child(2) { transition-delay: .08s; }
+.motion-ready .scroll-reveal.is-visible .service-group:nth-child(3) { transition-delay: .16s; }
+
+/* Footer: three service groups + company + contact (overrides the earlier footer rules at every width) */
+.footer-top { grid-template-columns: minmax(0, .8fr) minmax(0, 3.2fr); }
+.footer-cols { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
 
 /* Inner page hero + breadcrumb */
 .page-hero { display: grid; grid-template-columns: 1.35fr .65fr; align-items: end; gap: clamp(32px, 6vw, 90px); padding: clamp(52px, 8vh, 88px) 0 clamp(40px, 6vh, 64px); border-bottom: 1px solid #171d2a14; }
@@ -254,7 +270,15 @@ button.button-primary { border: 0; cursor: pointer; }
 .not-found-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
 .not-found-actions .text-link { margin-top: 0; }
 
+@media (max-width: 1100px) {
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+}
 @media (max-width: 900px) {
+  .service-groups { grid-template-columns: 1fr; grid-template-rows: none; }
+  .service-group { display: flex; flex-direction: column; grid-row: auto; padding: 24px 0 10px; border-right: 0; }
+  .service-group + .service-group { border-top: 1px solid #171d2a1d; }
+  .service-group h3 { margin-top: 18px; }
+  .footer-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; }
   .page-hero { grid-template-columns: 1fr; align-items: start; gap: 26px; }
   .page-hero-aside { max-width: 520px; }
   .related-grid { grid-template-columns: 1fr; }
@@ -264,6 +288,8 @@ button.button-primary { border: 0; cursor: pointer; }
   .related-section { margin-bottom: 78px; }
 }
 @media (max-width: 680px) {
+  .footer-cols { grid-template-columns: 1fr 1fr; }
+  .service-group h3 { font-size: 21px; }
   .page-hero { padding: 44px 0 36px; }
   .page-hero h1 { font-size: clamp(40px, 11vw, 56px); }
   .page-hero-aside > p { font-size: 14px; }
@@ -274,4 +300,14 @@ button.button-primary { border: 0; cursor: pointer; }
   .contact-page { padding: 36px 0 70px; }
   .form-grid { grid-template-columns: 1fr; }
   .form-actions > * { flex: 1 1 100%; justify-content: space-between; }
+}
+
+/* Desktop hero fits the first screen: size it by viewport height as well as width, so the headline and the whole
+   systems stage (message + tabs) are visible on load, e.g. 1080p laptops at 125% scaling (~1460x730 viewport).
+   Above the stage: header 82px + ~117px fixed + 33.6svh (plus the intro column on short screens); the stage takes what is left. Large screens keep the original maxima. */
+@media (min-width: 901px) {
+  .hero { padding-top: clamp(28px, 5svh, 76px); }
+  .hero-intro { padding-bottom: clamp(22px, 4svh, 42px); }
+  .hero h1 { font-size: clamp(60px, min(8.4vw, 13.5svh), 116px); }
+  .system-stage { min-height: clamp(280px, min(39vw, 66svh - 150px), 430px); }
 }
