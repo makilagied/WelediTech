@@ -37,7 +37,7 @@ There is no lint script and no test setup. `next.config.mjs` sets `typescript.ig
 - **Swahili review:** the Swahili copy is a draft awaiting native-speaker review.
 - **Service catalogue:** `serviceGroups` in `content/types.ts` defines three groups (Build / Connect / Grow) of four services. That order drives the home services section, footer columns, contact-form dropdown, sitemap and the structured-data offer catalogue. Each service has its own page at `/services/<slug>`.
 - **Adding a service:** add its slug to a group, add its copy to both dictionaries (TypeScript flags any that are missing), and add an icon in `components/service-icons.ts`.
-- **What's unique per service page:** only the hero and the "what we deliver" cards. The process, standards and call to action are shared.
+- **Service pages:** every section is service-specific; none repeats home content. The order is: hero (icon, group pill, CTA); "what we deliver" (`deliver`, 4 cards); "signs you need this" (`fit`, 3 statements in the dark approach-band layout); service FAQ (`faq`, 3 Q&A, also FAQPage JSON-LD); related services in the same group; and a closing CTA titled with the service name (`common.servicePage.cta`). Each service needs `deliver`, `fit` and `faq` in both dictionaries.
 - **Company facts** live in `lib/site.ts`: email, phone, WhatsApp, address, social profiles and country served. A `null` or empty value is simply not rendered. The header, footer, contact page and structured data all read from here, so don't hard-code contact details anywhere else.
 
 ### Links and page frame

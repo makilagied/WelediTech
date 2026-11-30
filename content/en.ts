@@ -32,15 +32,20 @@ export const en: Dictionary = {
     },
     servicePage: {
       deliverKicker: 'WHAT WE DELIVER',
-      processKicker: 'HOW WE WORK',
-      processTitleLines: ['Start wide.', 'Land precisely.'],
-      processIntro:
-        'Every engagement follows the same converging path: gather every input, focus on what matters, engineer in steps, and refine in real use.',
-      expectKicker: 'WHAT YOU CAN EXPECT',
-      expectTitleLines: ['Clarity at', 'every step.'],
-      expectIntro: 'The standards we bring to every project, whatever its size.',
+      fitKicker: 'IS THIS FOR YOU?',
+      fitTitleLines: ['Signs you', 'need this.'],
+      fitIntro: 'If any of these sound familiar, this service is a good place to start.',
+      faqKicker: 'QUESTIONS',
+      faqTitleLines: ['Questions about', 'this service.'],
+      faqIntro: 'Straight answers to what clients ask most.',
       relatedTitle: 'Related services',
       ctaButton: 'Talk to us about this',
+      cta: {
+        kicker: 'READY WHEN YOU ARE',
+        titleStart: 'Let’s talk about',
+        body: 'Tell us where you are today and where you want to be. We’ll come back with clear next steps.',
+        asideLabel: 'WE REPLY WITH HONEST NEXT STEPS',
+      },
     },
     footer: {
       note: 'Many moving parts. One clear direction.',
@@ -179,6 +184,12 @@ export const en: Dictionary = {
         { title: 'Web platforms', description: 'Marketplaces, booking systems, and online services built around your business model.' },
         { title: 'Content you control', description: 'Simple tools to update pages, news, and products without calling a developer.' },
       ],
+      fit: ["Your website is outdated, slow, or hard to update.", "Customers need to apply, pay, or track requests online.", "You want a platform that grows with your business model."],
+      faq: [
+        { question: "Can you redesign our existing website?", answer: "Yes. We review what works today, keep what’s valuable, and rebuild for speed, clarity, and easy updates." },
+        { question: "Will we be able to update content ourselves?", answer: "Yes. We set up simple tools so your team can edit pages, news, and products without a developer." },
+        { question: "Can the site take online payments?", answer: "Yes. We can connect your website or portal to mobile money, bank, and card payments." },
+      ],
     },
     'mobile-app-development': {
       name: 'Mobile apps',
@@ -196,6 +207,12 @@ export const en: Dictionary = {
         { title: 'Field and staff apps', description: 'Tools for data collection, sales, inspections, and deliveries, including offline use where coverage is weak.' },
         { title: 'Backends and APIs', description: 'The secure servers and connections that power your app and link it to your existing systems.' },
         { title: 'Launch and updates', description: 'Publishing to the app stores, monitoring after launch, and regular improvements.' },
+      ],
+      fit: ["Your customers expect to reach you through an app.", "Field staff still collect data on paper or in spreadsheets.", "You need an app that works well on everyday networks."],
+      faq: [
+        { question: "Android, iOS, or both?", answer: "We build for Android and iOS, and recommend the right approach based on who your users are and your budget." },
+        { question: "Can the app work offline?", answer: "Yes, where it matters. Field apps can store data on the phone and sync when the connection returns." },
+        { question: "Do you publish the app to the stores?", answer: "Yes. We handle publishing to the app stores, then monitor and improve the app after launch." },
       ],
     },
     'custom-business-systems': {
@@ -215,6 +232,12 @@ export const en: Dictionary = {
         { title: 'POS and inventory', description: 'Point-of-sale and stock tracking that keep every branch in sync.' },
         { title: 'HR and payroll', description: 'Staff records, leave, and payroll workflows with clear approvals.' },
       ],
+      fit: ["Work runs on spreadsheets, paper, and disconnected tools.", "Off-the-shelf software forces you to change how you work.", "Branches or departments can’t see the same data."],
+      faq: [
+        { question: "Can you replace our spreadsheets with a system?", answer: "Yes. We map how work happens today, then build a system that keeps what works and removes the manual steps." },
+        { question: "Can the system grow as we add branches or users?", answer: "Yes. We design for growth from the start, so new branches, users, and modules can be added later." },
+        { question: "Can it connect to payments and TRA requirements?", answer: "Yes. Systems can integrate with mobile money, banks, and fiscal device requirements where needed." },
+      ],
     },
     'ui-ux-design': {
       name: 'UI/UX design',
@@ -232,6 +255,12 @@ export const en: Dictionary = {
         { title: 'Prototypes', description: 'Clickable designs you can test and refine before anything is built.' },
         { title: 'Interface design', description: 'Polished screens for web and mobile that reflect your brand and work for everyone.' },
         { title: 'Design systems', description: 'Reusable components and guidelines that keep every product consistent.' },
+      ],
+      fit: ["Users find your product confusing or hard to use.", "You’re planning a new product and want to test ideas first.", "Your products look and behave inconsistently."],
+      faq: [
+        { question: "Can you design without building?", answer: "Yes. We can deliver research, prototypes, and designs ready for your own developers, or carry on into engineering." },
+        { question: "How do you test designs?", answer: "We put clickable prototypes in front of real users and refine them based on what we learn." },
+        { question: "Will the designs work in Swahili?", answer: "Yes. We design layouts that work in both English and Swahili, including longer text." },
       ],
     },
 
@@ -253,6 +282,12 @@ export const en: Dictionary = {
         { title: 'GePG integration', description: 'Government bill payments through the Government e-Payment Gateway.' },
         { title: 'Reconciliation', description: 'Automatic matching of transactions to invoices, with clear reports for finance.' },
       ],
+      fit: ["Customers want to pay with mobile money, cards, or bank transfer.", "Your team reconciles payments by hand.", "You need to collect government payments through GePG."],
+      faq: [
+        { question: "Which payment methods can you integrate?", answer: "Mobile money, bank APIs, card payments, and GePG, chosen to match how your customers prefer to pay." },
+        { question: "How do you keep payments secure?", answer: "We use encrypted connections, verify every transaction, and keep a clear audit trail." },
+        { question: "Can payments reconcile automatically?", answer: "Yes. Transactions can be matched to invoices automatically, with reports your finance team can trust." },
+      ],
     },
     'ussd-sms': {
       name: 'USSD & SMS solutions',
@@ -270,6 +305,12 @@ export const en: Dictionary = {
         { title: 'Bulk SMS', description: 'Reliable messaging for alerts, reminders, and campaigns, with delivery reports.' },
         { title: 'Two-way SMS', description: 'Keyword and reply-based services that let customers interact by text.' },
         { title: 'System integration', description: 'USSD and SMS connected to your databases, payments, and business rules.' },
+      ],
+      fit: ["Many of your customers use basic phones or have no data.", "You send reminders, alerts, or confirmations to customers.", "You want customers to check balances or make requests on the go."],
+      faq: [
+        { question: "Do customers need internet for USSD or SMS?", answer: "No. USSD and SMS work on any mobile phone with network coverage, without internet or a smartphone." },
+        { question: "Can USSD connect to our existing system?", answer: "Yes. We connect USSD menus and SMS to your databases, payments, and business rules." },
+        { question: "Can we see whether messages are delivered?", answer: "Yes. Bulk SMS includes delivery reports, so you can see what reached your customers." },
       ],
     },
     'government-integrations': {
@@ -289,6 +330,12 @@ export const en: Dictionary = {
         { title: 'Government payments', description: 'Bill and payment flows connected to GePG.' },
         { title: 'Reporting', description: 'Accurate data exchange and reports for the authorities you work with.' },
       ],
+      fit: ["Your sales or billing must meet TRA fiscal requirements.", "You need to verify customer or staff identities.", "You collect payments or exchange data with public institutions."],
+      faq: [
+        { question: "Which government systems can you integrate with?", answer: "Platforms such as TRA fiscal devices (EFD/VFD), NIDA identity verification, and GePG, depending on your needs." },
+        { question: "Do you handle the technical requirements?", answer: "Yes. We design integrations around the official specifications and test them against real scenarios before going live." },
+        { question: "Can integrations be added to our existing system?", answer: "Yes. We can connect your current software to public systems without rebuilding everything." },
+      ],
     },
     'cloud-devops': {
       name: 'Cloud hosting & DevOps',
@@ -306,6 +353,12 @@ export const en: Dictionary = {
         { title: 'Automated deployments', description: 'Pipelines that release updates safely and repeatably, without downtime drama.' },
         { title: 'Monitoring and alerts', description: 'Visibility into performance and errors, with alerts before users notice.' },
         { title: 'Backups and recovery', description: 'Regular backups and a tested plan to restore service quickly.' },
+      ],
+      fit: ["Your systems run on ageing servers or a single machine.", "Releasing updates is slow, manual, or risky.", "You have no clear backups or recovery plan."],
+      faq: [
+        { question: "Can you move our systems to the cloud?", answer: "Yes. We plan migrations step by step to keep disruption to a minimum." },
+        { question: "Will cloud hosting be expensive?", answer: "We size infrastructure to your real demand and give you clear visibility into costs." },
+        { question: "What happens if something fails?", answer: "Monitoring, alerts, and tested backups mean problems are caught early and service can be restored quickly." },
       ],
     },
 
@@ -327,6 +380,12 @@ export const en: Dictionary = {
         { title: 'Automation', description: 'Workflows that handle repetitive tasks such as data entry, matching, and notifications.' },
         { title: 'AI assistants', description: 'Assistants grounded in your own information, with clear limits and human oversight.' },
       ],
+      fit: ["Your data is spread across spreadsheets and systems.", "Reports take days to prepare by hand.", "Your team repeats the same tasks every day."],
+      faq: [
+        { question: "Do we need a lot of data to use AI?", answer: "Not always. We start with the problem and check the data you have before recommending an approach." },
+        { question: "Is our data safe?", answer: "Privacy and data protection are considered at every step, with clear limits on how data is used." },
+        { question: "Will AI replace our staff?", answer: "Our aim is to remove repetitive work so your team can focus on judgment and customers, with people kept in the loop." },
+      ],
     },
     'system-modernization': {
       name: 'System modernization',
@@ -344,6 +403,12 @@ export const en: Dictionary = {
         { title: 'Modernization roadmap', description: 'A staged plan that balances quick wins with long-term change.' },
         { title: 'Incremental rebuilds', description: 'Replacing the riskiest parts first while everything else keeps running.' },
         { title: 'Data migration', description: 'Moving records safely between old and new systems, verified at every step.' },
+      ],
+      fit: ["Your core system is old, slow, or hard to change.", "Few people understand how the current system works.", "You want to modernize without stopping operations."],
+      faq: [
+        { question: "Do we have to replace everything at once?", answer: "No. We modernize in stages, replacing the riskiest parts first while the rest keeps running." },
+        { question: "What happens to our existing data?", answer: "We migrate records carefully between old and new systems and verify them at every step." },
+        { question: "How do we decide what to keep?", answer: "We start with a technical assessment and give you clear options and trade-offs in plain language." },
       ],
     },
     'it-consulting': {
@@ -363,6 +428,12 @@ export const en: Dictionary = {
         { title: 'Technology selection', description: 'Help choosing the right platforms and vendors, and avoiding costly lock-in.' },
         { title: 'Project guidance', description: 'Experienced technical oversight to keep projects on track.' },
       ],
+      fit: ["You’re planning a major technology investment.", "You’re unsure whether your systems are secure or fit for purpose.", "A project is behind schedule or off track."],
+      faq: [
+        { question: "What does a system audit cover?", answer: "Your software, infrastructure, and security, with a prioritized list of recommendations." },
+        { question: "Can you help us choose a vendor?", answer: "Yes. We help you compare platforms and vendors against your needs and avoid costly lock-in." },
+        { question: "Can you oversee a project another team is building?", answer: "Yes. We can provide technical oversight to keep the project on track and quality high." },
+      ],
     },
     'maintenance-support': {
       name: 'Maintenance & support',
@@ -380,6 +451,12 @@ export const en: Dictionary = {
         { title: 'Updates and security', description: 'Regular updates and security patches that keep systems safe.' },
         { title: 'Improvements', description: 'Small enhancements based on feedback, so your system keeps getting better.' },
         { title: 'Help desk', description: 'A clear channel for your team to report problems and get answers.' },
+      ],
+      fit: ["Your system is live but nobody is looking after it.", "Bugs and requests pile up without a clear process.", "You worry about security updates and downtime."],
+      faq: [
+        { question: "Can you support systems you didn’t build?", answer: "Often, yes. We start with a review to understand the system before agreeing on support." },
+        { question: "How do we report problems?", answer: "Your team gets a clear channel to report issues and follow their progress." },
+        { question: "What does ongoing support include?", answer: "Fixes, updates, security patches, and small improvements, agreed in a monthly arrangement." },
       ],
     },
   },

@@ -33,15 +33,20 @@ export const sw: Dictionary = {
     },
     servicePage: {
       deliverKicker: 'TUNACHOTOA',
-      processKicker: 'TUNAVYOFANYA KAZI',
-      processTitleLines: ['Anza kwa upana.', 'Maliza kwa usahihi.'],
-      processIntro:
-        'Kila mradi hufuata njia ileile inayoelekea lengo moja: kukusanya kila taarifa, kulenga yaliyo muhimu, kujenga hatua kwa hatua na kuboresha katika matumizi halisi.',
-      expectKicker: 'UNACHOWEZA KUTARAJIA',
-      expectTitleLines: ['Uwazi katika', 'kila hatua.'],
-      expectIntro: 'Viwango tunavyoleta katika kila mradi, uwe mdogo au mkubwa.',
+      fitKicker: 'JE, HII NI KWA AJILI YAKO?',
+      fitTitleLines: ['Dalili kwamba', 'unahitaji hili.'],
+      fitIntro: 'Kama mojawapo ya haya yanakuhusu, huduma hii ni mahali pazuri pa kuanzia.',
+      faqKicker: 'MASWALI',
+      faqTitleLines: ['Maswali kuhusu', 'huduma hii.'],
+      faqIntro: 'Majibu ya moja kwa moja kwa maswali ambayo wateja huuliza zaidi.',
       relatedTitle: 'Huduma zinazohusiana',
       ctaButton: 'Zungumza nasi kuhusu huduma hii',
+      cta: {
+        kicker: 'TUKO TAYARI UKIWA TAYARI',
+        titleStart: 'Tuzungumze kuhusu',
+        body: 'Tueleze ulipo leo na unapotaka kufika. Tutarudi na hatua zinazofuata zilizo wazi.',
+        asideLabel: 'TUNAJIBU NA HATUA ZA KWELI ZINAZOFUATA',
+      },
     },
     footer: {
       note: 'Sehemu nyingi. Mwelekeo mmoja wazi.',
@@ -180,6 +185,12 @@ export const sw: Dictionary = {
         { title: 'Majukwaa ya wavuti', description: 'Masoko ya mtandaoni, mifumo ya kuweka nafasi na huduma za mtandaoni zilizojengwa kulingana na biashara yako.' },
         { title: 'Maudhui unayoyadhibiti', description: 'Zana rahisi za kubadilisha kurasa, habari na bidhaa bila kumtegemea msanidi programu.' },
       ],
+      fit: ["Tovuti yako ni ya zamani, inachelewa au ni ngumu kubadilisha.", "Wateja wanahitaji kuomba huduma, kulipa au kufuatilia maombi mtandaoni.", "Unataka jukwaa linalokua pamoja na biashara yako."],
+      faq: [
+        { question: "Mnaweza kusanifu upya tovuti yetu iliyopo?", answer: "Ndiyo. Tunakagua kinachofanya kazi leo, tunabakiza chenye thamani na kujenga upya kwa kasi, uwazi na urahisi wa kubadilisha." },
+        { question: "Tutaweza kubadilisha maudhui sisi wenyewe?", answer: "Ndiyo. Tunaweka zana rahisi ili timu yako ibadilishe kurasa, habari na bidhaa bila msanidi programu." },
+        { question: "Tovuti inaweza kupokea malipo mtandaoni?", answer: "Ndiyo. Tunaweza kuunganisha tovuti au lango lako na pesa kwa simu, benki na malipo ya kadi." },
+      ],
     },
     'mobile-app-development': {
       name: 'Programu za simu',
@@ -197,6 +208,12 @@ export const sw: Dictionary = {
         { title: 'Programu za wafanyakazi', description: 'Zana za kukusanya data, mauzo, ukaguzi na usambazaji, zikiwemo za kufanya kazi bila mtandao pale ambapo mtandao ni dhaifu.' },
         { title: 'Seva na API', description: 'Seva salama na miunganiko inayoendesha programu yako na kuiunganisha na mifumo yako iliyopo.' },
         { title: 'Uzinduzi na masasisho', description: 'Kuchapisha kwenye maduka ya programu, kufuatilia baada ya uzinduzi na maboresho ya mara kwa mara.' },
+      ],
+      fit: ["Wateja wako wanatarajia kukufikia kupitia programu ya simu.", "Wafanyakazi wa uwandani bado wanakusanya data kwenye karatasi au majedwali.", "Unahitaji programu inayofanya kazi vizuri kwenye mitandao ya kawaida."],
+      faq: [
+        { question: "Android, iOS au zote mbili?", answer: "Tunajenga kwa Android na iOS, na tunapendekeza mbinu sahihi kulingana na watumiaji wako na bajeti yako." },
+        { question: "Programu inaweza kufanya kazi bila mtandao?", answer: "Ndiyo, pale inapohitajika. Programu za uwandani zinaweza kuhifadhi data kwenye simu na kusawazisha mtandao ukirudi." },
+        { question: "Mnachapisha programu kwenye maduka?", answer: "Ndiyo. Tunashughulikia uchapishaji kwenye maduka ya programu, kisha tunafuatilia na kuboresha baada ya uzinduzi." },
       ],
     },
     'custom-business-systems': {
@@ -216,6 +233,12 @@ export const sw: Dictionary = {
         { title: 'POS na bidhaa', description: 'Mauzo na ufuatiliaji wa bidhaa unaofanya kila tawi liende sambamba.' },
         { title: 'Rasilimali watu na mishahara', description: 'Kumbukumbu za wafanyakazi, likizo na mishahara kwa idhini zilizo wazi.' },
       ],
+      fit: ["Kazi inaendeshwa kwa majedwali, karatasi na zana zisizounganishwa.", "Programu za kawaida zinakulazimisha kubadilisha jinsi unavyofanya kazi.", "Matawi au idara haziwezi kuona data ileile."],
+      faq: [
+        { question: "Mnaweza kubadilisha majedwali yetu kuwa mfumo?", answer: "Ndiyo. Tunachambua jinsi kazi inavyofanyika leo, kisha tunajenga mfumo unaobakiza kinachofanya kazi na kuondoa hatua za mkono." },
+        { question: "Mfumo unaweza kukua tunapoongeza matawi au watumiaji?", answer: "Ndiyo. Tunasanifu kwa ajili ya ukuaji tangu mwanzo, ili matawi, watumiaji na moduli mpya ziongezwe baadaye." },
+        { question: "Unaweza kuunganishwa na malipo na mahitaji ya TRA?", answer: "Ndiyo. Mifumo inaweza kuunganishwa na pesa kwa simu, benki na mahitaji ya mashine za kodi pale inapohitajika." },
+      ],
     },
     'ui-ux-design': {
       name: 'Usanifu wa UI/UX',
@@ -233,6 +256,12 @@ export const sw: Dictionary = {
         { title: 'Mifano', description: 'Miundo inayobofyeka unayoweza kujaribu na kuiboresha kabla ya kujenga chochote.' },
         { title: 'Usanifu wa miundo', description: 'Kurasa za wavuti na simu zilizokamilika zinazoakisi chapa yako na zinazofaa kwa kila mtu.' },
         { title: 'Mifumo ya usanifu', description: 'Vipengele na miongozo inayotumika tena ili kila bidhaa iwe na mwonekano mmoja.' },
+      ],
+      fit: ["Watumiaji wanaona bidhaa yako inachanganya au ni ngumu kutumia.", "Unapanga bidhaa mpya na unataka kujaribu mawazo kwanza.", "Bidhaa zako zina mwonekano na tabia zisizolingana."],
+      faq: [
+        { question: "Mnaweza kusanifu bila kujenga?", answer: "Ndiyo. Tunaweza kutoa utafiti, mifano na miundo tayari kwa wasanidi wako, au kuendelea hadi uhandisi." },
+        { question: "Mnajaribuje miundo?", answer: "Tunaweka mifano inayobofyeka mbele ya watumiaji halisi na kuiboresha kulingana na tunachojifunza." },
+        { question: "Miundo itafanya kazi kwa Kiswahili?", answer: "Ndiyo. Tunasanifu miundo inayofanya kazi kwa Kiingereza na Kiswahili, ikiwemo maandishi marefu." },
       ],
     },
 
@@ -254,6 +283,12 @@ export const sw: Dictionary = {
         { title: 'Muunganiko wa GePG', description: 'Malipo ya bili za serikali kupitia Mfumo wa Kielektroniki wa Malipo ya Serikali (GePG).' },
         { title: 'Ulinganishaji wa hesabu', description: 'Kulinganisha miamala na ankara kiotomatiki, pamoja na ripoti zilizo wazi kwa idara ya fedha.' },
       ],
+      fit: ["Wateja wanataka kulipa kwa pesa kwa simu, kadi au uhamisho wa benki.", "Timu yako inalinganisha malipo kwa mkono.", "Unahitaji kukusanya malipo ya serikali kupitia GePG."],
+      faq: [
+        { question: "Mnaweza kuunganisha njia gani za malipo?", answer: "Pesa kwa simu, API za benki, malipo ya kadi na GePG, kulingana na jinsi wateja wako wanavyopenda kulipa." },
+        { question: "Mnalindaje usalama wa malipo?", answer: "Tunatumia miunganisho iliyosimbwa, tunathibitisha kila muamala na kuhifadhi kumbukumbu za ukaguzi zilizo wazi." },
+        { question: "Malipo yanaweza kulinganishwa kiotomatiki?", answer: "Ndiyo. Miamala inaweza kulinganishwa na ankara kiotomatiki, pamoja na ripoti ambazo idara ya fedha inaweza kuziamini." },
+      ],
     },
     'ussd-sms': {
       name: 'Suluhisho za USSD na SMS',
@@ -271,6 +306,12 @@ export const sw: Dictionary = {
         { title: 'SMS za jumla', description: 'Ujumbe wa uhakika kwa tahadhari, vikumbusho na kampeni, pamoja na ripoti za kufika kwa ujumbe.' },
         { title: 'SMS za pande mbili', description: 'Huduma za maneno maalum na majibu zinazowawezesha wateja kuwasiliana kwa ujumbe.' },
         { title: 'Muunganiko wa mifumo', description: 'USSD na SMS zilizounganishwa na kanzidata zako, malipo na kanuni za biashara yako.' },
+      ],
+      fit: ["Wateja wako wengi wanatumia simu za kawaida au hawana data.", "Unatuma vikumbusho, tahadhari au uthibitisho kwa wateja.", "Unataka wateja waangalie salio au watume maombi popote walipo."],
+      faq: [
+        { question: "Wateja wanahitaji intaneti kwa USSD au SMS?", answer: "Hapana. USSD na SMS zinafanya kazi kwenye simu yoyote yenye mtandao, bila intaneti wala simu janja." },
+        { question: "USSD inaweza kuunganishwa na mfumo wetu uliopo?", answer: "Ndiyo. Tunaunganisha menyu za USSD na SMS na kanzidata zako, malipo na kanuni za biashara yako." },
+        { question: "Tunaweza kuona kama ujumbe umefika?", answer: "Ndiyo. SMS za jumla zina ripoti za kufika kwa ujumbe, ili uone kilichowafikia wateja wako." },
       ],
     },
     'government-integrations': {
@@ -290,6 +331,12 @@ export const sw: Dictionary = {
         { title: 'Malipo ya serikali', description: 'Bili na malipo yaliyounganishwa na GePG.' },
         { title: 'Ripoti', description: 'Ubadilishanaji sahihi wa data na ripoti kwa mamlaka unazofanya nazo kazi.' },
       ],
+      fit: ["Mauzo au bili zako zinapaswa kukidhi mahitaji ya kodi ya TRA.", "Unahitaji kuthibitisha utambulisho wa wateja au wafanyakazi.", "Unakusanya malipo au kubadilishana data na taasisi za umma."],
+      faq: [
+        { question: "Mnaweza kuunganisha na mifumo gani ya serikali?", answer: "Majukwaa kama mashine za kodi za TRA (EFD/VFD), uthibitishaji wa utambulisho wa NIDA na GePG, kulingana na mahitaji yako." },
+        { question: "Mnashughulikia mahitaji ya kiufundi?", answer: "Ndiyo. Tunasanifu miunganiko kulingana na vipimo rasmi na kuijaribu kwa hali halisi kabla ya kuanza kutumika." },
+        { question: "Miunganiko inaweza kuongezwa kwenye mfumo wetu uliopo?", answer: "Ndiyo. Tunaweza kuunganisha programu yako ya sasa na mifumo ya umma bila kujenga upya kila kitu." },
+      ],
     },
     'cloud-devops': {
       name: 'Wingu na DevOps',
@@ -307,6 +354,12 @@ export const sw: Dictionary = {
         { title: 'Utoaji wa kiotomatiki', description: 'Njia za kutoa masasisho kwa usalama na kwa kujirudia, bila huduma kukatika.' },
         { title: 'Ufuatiliaji na tahadhari', description: 'Mwonekano wa utendaji na hitilafu, pamoja na tahadhari kabla watumiaji hawajagundua.' },
         { title: 'Nakala rudufu na urejeshaji', description: 'Nakala rudufu za mara kwa mara na mpango uliojaribiwa wa kurejesha huduma haraka.' },
+      ],
+      fit: ["Mifumo yako inaendeshwa kwenye seva za zamani au mashine moja.", "Kutoa masasisho ni polepole, kwa mkono au kuna hatari.", "Huna nakala rudufu wala mpango wa urejeshaji ulio wazi."],
+      faq: [
+        { question: "Mnaweza kuhamisha mifumo yetu kwenda kwenye wingu?", answer: "Ndiyo. Tunapanga uhamishaji hatua kwa hatua ili kupunguza usumbufu." },
+        { question: "Uhifadhi wa wingu utakuwa ghali?", answer: "Tunapanga miundombinu kulingana na mahitaji yako halisi na kukupa mwonekano wazi wa gharama." },
+        { question: "Nini kinatokea kitu kikiharibika?", answer: "Ufuatiliaji, tahadhari na nakala rudufu zilizojaribiwa humaanisha matatizo yanagunduliwa mapema na huduma inarejeshwa haraka." },
       ],
     },
 
@@ -328,6 +381,12 @@ export const sw: Dictionary = {
         { title: 'Uendeshaji wa kiotomatiki', description: 'Michakato inayoshughulikia kazi zinazojirudia kama kuingiza data, kulinganisha na kutuma taarifa.' },
         { title: 'Wasaidizi wa AI', description: 'Wasaidizi wanaotegemea taarifa zako mwenyewe, wenye mipaka iliyo wazi na usimamizi wa binadamu.' },
       ],
+      fit: ["Data yako imetawanyika kwenye majedwali na mifumo mbalimbali.", "Ripoti zinachukua siku kuandaliwa kwa mkono.", "Timu yako inarudia kazi zilezile kila siku."],
+      faq: [
+        { question: "Tunahitaji data nyingi ili kutumia AI?", answer: "Si lazima. Tunaanza na tatizo na kukagua data uliyonayo kabla ya kupendekeza mbinu." },
+        { question: "Data yetu iko salama?", answer: "Faragha na ulinzi wa data huzingatiwa kila hatua, kwa mipaka iliyo wazi ya jinsi data inavyotumika." },
+        { question: "AI itachukua nafasi ya wafanyakazi wetu?", answer: "Lengo letu ni kuondoa kazi zinazojirudia ili timu yako ilenge busara na wateja, huku binadamu wakibaki katika mchakato." },
+      ],
     },
     'system-modernization': {
       name: 'Uboreshaji wa mifumo',
@@ -345,6 +404,12 @@ export const sw: Dictionary = {
         { title: 'Ramani ya uboreshaji', description: 'Mpango wa awamu unaosawazisha mafanikio ya haraka na mabadiliko ya muda mrefu.' },
         { title: 'Kujenga upya kwa awamu', description: 'Kubadilisha sehemu zenye hatari zaidi kwanza huku kila kitu kingine kikiendelea kufanya kazi.' },
         { title: 'Uhamishaji wa data', description: 'Kuhamisha kumbukumbu kwa usalama kati ya mifumo ya zamani na mipya, zikithibitishwa kila hatua.' },
+      ],
+      fit: ["Mfumo wako mkuu ni wa zamani, unachelewa au ni mgumu kubadilisha.", "Watu wachache wanaelewa jinsi mfumo wa sasa unavyofanya kazi.", "Unataka kuboresha bila kusimamisha shughuli."],
+      faq: [
+        { question: "Ni lazima kubadilisha kila kitu kwa mara moja?", answer: "Hapana. Tunaboresha kwa awamu, tukibadilisha sehemu zenye hatari zaidi kwanza huku zingine zikiendelea kufanya kazi." },
+        { question: "Nini kinatokea kwa data yetu iliyopo?", answer: "Tunahamisha kumbukumbu kwa umakini kati ya mifumo ya zamani na mipya na kuzithibitisha kila hatua." },
+        { question: "Tunaamuaje cha kubakiza?", answer: "Tunaanza na tathmini ya kiufundi na kukupa chaguo na athari zake kwa lugha rahisi." },
       ],
     },
     'it-consulting': {
@@ -364,6 +429,12 @@ export const sw: Dictionary = {
         { title: 'Uchaguzi wa teknolojia', description: 'Msaada wa kuchagua majukwaa na wauzaji sahihi, na kuepuka kufungwa kwa gharama kubwa.' },
         { title: 'Usimamizi wa miradi', description: 'Usimamizi wa kiufundi wenye uzoefu ili miradi ibaki kwenye mstari.' },
       ],
+      fit: ["Unapanga uwekezaji mkubwa wa teknolojia.", "Huna uhakika kama mifumo yako ni salama au inafaa kwa kazi yake.", "Mradi umechelewa au umetoka kwenye mstari."],
+      faq: [
+        { question: "Ukaguzi wa mfumo unahusisha nini?", answer: "Programu, miundombinu na usalama wako, pamoja na orodha ya mapendekezo kwa vipaumbele." },
+        { question: "Mnaweza kutusaidia kuchagua muuzaji?", answer: "Ndiyo. Tunakusaidia kulinganisha majukwaa na wauzaji dhidi ya mahitaji yako na kuepuka kufungwa kwa gharama kubwa." },
+        { question: "Mnaweza kusimamia mradi unaojengwa na timu nyingine?", answer: "Ndiyo. Tunaweza kutoa usimamizi wa kiufundi ili mradi ubaki kwenye mstari na ubora uwe wa juu." },
+      ],
     },
     'maintenance-support': {
       name: 'Matengenezo na msaada',
@@ -381,6 +452,12 @@ export const sw: Dictionary = {
         { title: 'Masasisho na usalama', description: 'Masasisho ya mara kwa mara na viraka vya usalama vinavyolinda mifumo.' },
         { title: 'Maboresho', description: 'Maboresho madogo kulingana na maoni, ili mfumo wako uendelee kuwa bora.' },
         { title: 'Dawati la msaada', description: 'Njia ya wazi kwa timu yako kuripoti matatizo na kupata majibu.' },
+      ],
+      fit: ["Mfumo wako unatumika lakini hakuna anayeutunza.", "Hitilafu na maombi yanarundikana bila utaratibu ulio wazi.", "Una wasiwasi kuhusu masasisho ya usalama na huduma kukatika."],
+      faq: [
+        { question: "Mnaweza kutunza mifumo ambayo hamkuijenga?", answer: "Mara nyingi, ndiyo. Tunaanza na tathmini ili kuelewa mfumo kabla ya kukubaliana kuhusu msaada." },
+        { question: "Tunaripotije matatizo?", answer: "Timu yako inapata njia ya wazi ya kuripoti matatizo na kufuatilia maendeleo yake." },
+        { question: "Msaada endelevu unahusisha nini?", answer: "Marekebisho, masasisho, viraka vya usalama na maboresho madogo, yaliyokubaliwa kwa makubaliano ya kila mwezi." },
       ],
     },
   },

@@ -32,6 +32,10 @@ export type ServiceContent = {
   deliverTitleLines: TitleLines
   deliverIntro: string
   deliver: readonly Item[]
+  /** Three situations that mean this service is a good fit ("Signs you need this"). */
+  fit: readonly string[]
+  /** Service-specific questions, also emitted as FAQPage structured data. */
+  faq: readonly { question: string; answer: string }[]
 }
 
 export type Dictionary = {
@@ -44,14 +48,16 @@ export type Dictionary = {
     contactCta: { kicker: string; titleLines: TitleLines; body: string; button: string; asideLabel: string }
     servicePage: {
       deliverKicker: string
-      processKicker: string
-      processTitleLines: TitleLines
-      processIntro: string
-      expectKicker: string
-      expectTitleLines: TitleLines
-      expectIntro: string
+      fitKicker: string
+      fitTitleLines: TitleLines
+      fitIntro: string
+      faqKicker: string
+      faqTitleLines: TitleLines
+      faqIntro: string
       relatedTitle: string
       ctaButton: string
+      /** Closing CTA: the second title line is the service name. */
+      cta: { kicker: string; titleStart: string; body: string; asideLabel: string }
     }
     footer: { note: string; rights: string; companyTitle: string; contactTitle: string; privacy: string }
     notFound: { metaTitle: string; title: string; body: string; home: string; contact: string }

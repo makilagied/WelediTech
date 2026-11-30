@@ -434,3 +434,18 @@ html::-webkit-scrollbar { display: none; }
   .local-card + .local-card { border-top: 1px solid #171d2a20; }
 }
 .name-meta span + span::before { margin-right: 14px; color: #5d6b80; content: "/"; }
+
+/* ---------- Service pages: hero meta, "signs you need this" band ---------- */
+.service-hero-meta { display: flex; align-items: center; gap: 12px; margin: 0 0 22px; }
+.service-hero-meta .service-icon { width: 40px; height: 40px; background: #fff; }
+.service-hero-meta .service-icon svg { width: 18px; height: 18px; }
+.service-hero-group { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid #3459db35; border-radius: 999px; color: var(--blue); font: 11px/1 var(--font-mono), monospace; letter-spacing: .1em; text-transform: uppercase; }
+.service-hero-group svg { width: 14px; height: 14px; }
+.fit-section { margin-bottom: 104px; }
+.fit-list { margin: 0; padding: 0; list-style: none; }
+.fit-list .approach-step { min-height: 92px; }
+.weledi-shell .fit-list .fit-text { max-width: 460px; margin: 0; color: #f4f7fc; font-size: 18px; line-height: 1.45; letter-spacing: -.02em; }
+.fit-list .step-arrow { width: 18px; color: var(--cyan); }
+.faq-section#service-faq { padding-top: 0; }
+@media (max-width: 900px) { .fit-section { margin-bottom: 78px; } }
+@media (max-width: 680px) { .fit-section { margin-bottom: 70px; } .weledi-shell .fit-list .fit-text { font-size: 16px; } }

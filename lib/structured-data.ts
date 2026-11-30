@@ -91,6 +91,15 @@ export function serviceJsonLd(locale: Locale, slug: ServiceSlug) {
         areaServed: { '@type': 'Country', name: site.areaServed },
       },
       {
+        '@type': 'FAQPage',
+        inLanguage: locale,
+        mainEntity: service.faq.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: { '@type': 'Answer', text: item.answer },
+        })),
+      },
+      {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: site.name, item: absoluteUrl(localePath(locale)) },
