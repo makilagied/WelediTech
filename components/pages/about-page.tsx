@@ -1,21 +1,17 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowUpRight, Languages, MapPinned, PlugZap, Signal } from 'lucide-react'
-import { principleIcons } from '@/components/home/home-page'
-import { serviceGroupIcons } from '@/components/service-icons'
-import { ApproachSection } from '@/components/sections/approach-section'
 import { ContactCta } from '@/components/sections/contact-cta'
-import { PrinciplesSection } from '@/components/sections/principles-section'
 import { PageHero } from '@/components/site/page-hero'
 import { SiteShell } from '@/components/site/site-shell'
-import { getDictionary, serviceGroups } from '@/content'
+import { getDictionary } from '@/content'
 import { localePath, type Locale } from '@/lib/i18n'
 import { pageMetadata } from '@/lib/metadata'
 
 // Same order as about.local.items in the dictionaries.
 const localIcons = [PlugZap, Signal, MapPinned, Languages]
-// Lines entering from the right and converging toward the word (viewBox 600x320, point at 0,160).
-const nameLines = [16, 72, 128, 160, 192, 248, 304]
+// Lines fanning out from the dot after "Weledi" (viewBox 1100x320, dot at 0,160).
+const nameLines = [8, 64, 120, 160, 200, 256, 312]
 
 export function aboutMetadata(locale: Locale): Metadata {
   const { about } = getDictionary(locale)
@@ -24,7 +20,7 @@ export function aboutMetadata(locale: Locale): Metadata {
 
 export function AboutPage({ locale }: { locale: Locale }) {
   const dict = getDictionary(locale)
-  const { about, home } = dict
+  const { about } = dict
   const homePath = localePath(locale)
   const contactHref = localePath(locale, '/contact')
 
@@ -41,12 +37,24 @@ export function AboutPage({ locale }: { locale: Locale }) {
 
       {/* The name, set like a dictionary entry, with the converge lines resolving into the word. */}
       <section className="name-band scroll-reveal" aria-labelledby="name-title">
-        <svg className="name-lines" viewBox="0 0 600 320" preserveAspectRatio="none" aria-hidden="true">
-          {nameLines.map((y) => <path key={y} d={`M600 ${y}C300 ${y} 220 160 0 160`} />)}
-        </svg>
         <div className="name-entry">
           <span className="section-kicker section-kicker-light"><i /> {about.name.kicker}</span>
-          <h2 id="name-title" lang="sw">{about.name.word}<span className="name-point" aria-hidden="true" /></h2>
+          <h2 id="name-title" lang="sw">
+            {about.name.word}
+            {/* The lines are anchored to the dot itself, so they always meet it whatever the screen size. */}
+            <span className="name-point" aria-hidden="true">
+              <svg className="name-lines" viewBox="0 0 1100 320" aria-hidden="true">
+                <defs>
+                  <linearGradient id="name-line-stroke" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1100" y2="0">
+                    <stop offset="0" stopColor="#8bd9f7" stopOpacity="0.55" />
+                    <stop offset="0.35" stopColor="#8bd9f7" stopOpacity="0.14" />
+                    <stop offset="1" stopColor="#8bd9f7" stopOpacity="0.04" />
+                  </linearGradient>
+                </defs>
+                {nameLines.map((y) => <path key={y} d={`M0 160C220 160 360 ${y} 1100 ${y}`} />)}
+              </svg>
+            </span>
+          </h2>
           <p className="name-meta"><span>{about.name.pronunciation}</span><span>{about.name.wordType}</span></p>
         </div>
         <div className="name-definition">
@@ -92,34 +100,8 @@ export function AboutPage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <ApproachSection id="approach" kicker={home.approach.kicker} titleLines={home.approach.titleLines} intro={home.approach.intro} link={{ href: contactHref, label: home.approach.link }} steps={home.approach.steps} />
-
-      <PrinciplesSection id="principles" className="principles-after-dark" kicker={home.principles.kicker} titleLines={home.principles.titleLines} intro={home.principles.intro} items={home.principles.items} icons={principleIcons} />
-
-      <section className="content-section scroll-reveal" aria-labelledby="about-services-title">
-        <div className="section-heading">
-          <div>
-            <span className="section-kicker"><i /> {about.services.kicker}</span>
-            <h2 id="about-services-title">{about.services.titleLines[0]}<br /><span>{about.services.titleLines[1]}</span></h2>
-          </div>
-          <p>{about.services.intro}</p>
-        </div>
-        <div className="related-grid">
-          {serviceGroups.map((group) => {
-            const Icon = serviceGroupIcons[group.id]
-            const copy = dict.serviceGroups[group.id]
-            return (
-              <Link className="related-card" key={group.id} href={`${homePath}#capabilities-${group.id}`}>
-                <span className="service-icon"><Icon aria-hidden="true" /></span>
-                <span className="related-text"><strong>{copy.name} · {group.services.length} {about.services.countLabel}</strong><span>{copy.intro}</span></span>
-                <ArrowUpRight className="related-arrow" aria-hidden="true" />
-              </Link>
-            )
-          })}
-        </div>
-      </section>
-
-      <ContactCta locale={locale} />
+      {/* About-only content: no home-page sections are repeated here. */}
+      <ContactCta locale={locale} id="about-cta" copy={about.cta} buttonLabel={about.cta.button} />
     </SiteShell>
   )
 }

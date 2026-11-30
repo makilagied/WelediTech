@@ -445,11 +445,12 @@ export const sw: Dictionary = {
         { title: 'Kiingereza na Kiswahili', description: 'Bidhaa na miundo inayozungumza na wateja na wafanyakazi wako kwa lugha wanayoipendelea.' },
       ],
     },
-    services: {
-      kicker: 'TUNACHOFANYA',
-      titleLines: ['Huduma nyingi.', 'Timu moja.'],
-      intro: 'Huduma kumi na mbili katika makundi matatu, ili uanze unapohitaji na kukua kutoka hapo.',
-      countLabel: 'huduma',
+    cta: {
+      kicker: 'FANYA KAZI NA WELEDI',
+      titleLines: ['Weledi,', 'pembeni yako.'],
+      body: 'Iwe unaanzisha kitu kipya au unataka kunyoosha ulichonacho, tungependa kusikia kuhusu hilo.',
+      button: 'Anzisha mazungumzo',
+      asideLabel: 'TUNAJIBU NA HATUA ZA KWELI ZINAZOFUATA',
     },
   },
 

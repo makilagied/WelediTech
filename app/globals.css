@@ -382,11 +382,11 @@ html::-webkit-scrollbar { display: none; }
 
 /* ---------- About page: name band, mission, built for Tanzania ---------- */
 .name-band { position: relative; overflow: hidden; isolation: isolate; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: clamp(32px, 6vw, 90px); margin-top: 72px; padding: clamp(40px, 6vw, 76px); background: #111c2f; color: #f5f8fc; }
-.name-lines { position: absolute; z-index: -1; top: 0; left: 34%; width: 66%; height: 100%; }
-.name-lines path { fill: none; stroke: #8bd9f7; stroke-opacity: .18; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.name-lines { position: absolute; z-index: -1; top: 50%; left: 50%; width: 1100px; height: 320px; transform: translateY(-50%); pointer-events: none; }
+.name-lines path { fill: none; stroke: url(#name-line-stroke); stroke-width: 1; }
 .name-entry h2 { display: inline-flex; align-items: flex-end; gap: .08em; margin: 24px 0 16px; font-size: clamp(64px, 9vw, 128px); line-height: .9; font-weight: 560; letter-spacing: -.07em; }
-.name-point { flex: 0 0 auto; width: .13em; height: .13em; margin-bottom: .1em; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 24px #8bd9f7aa; }
-.name-meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 0; color: #c1cada; font: 12px/1 var(--font-mono), monospace; letter-spacing: .14em; text-transform: uppercase; }
+.name-point { position: relative; flex: 0 0 auto; width: .13em; height: .13em; margin-bottom: .1em; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 24px #8bd9f7aa; }
+.name-meta { display: flex; flex-wrap: wrap; gap: 14px; margin: 0; color: #c1cada; font: 12px/1 var(--font-mono), monospace; letter-spacing: .14em; text-transform: uppercase; }
 .name-definition { padding-left: 26px; border-left: 1px solid #ffffff34; }
 .name-definition .name-def { margin: 0 0 16px; color: #fff; font-size: clamp(22px, 2.4vw, 32px); line-height: 1.3; letter-spacing: -.03em; }
 .name-definition p { margin: 0; color: #c4ccda; font-size: 15px; line-height: 1.8; }
@@ -402,8 +402,6 @@ html::-webkit-scrollbar { display: none; }
 .local-card + .local-card { padding-left: 22px; border-left: 1px solid #171d2a20; }
 .local-card h3 { margin: 22px 0 8px; font-size: 16px; font-weight: 570; letter-spacing: -.03em; }
 .local-card p { margin: 0; color: #5f6977; font-size: 14px; line-height: 1.7; }
-.principles-after-dark { margin-top: 104px; }
-
 /* ---------- Contact page: what happens next + contact methods ---------- */
 .contact-side { position: sticky; top: 110px; display: grid; gap: 16px; align-self: start; }
 .contact-side .contact-details { position: relative; top: 0; }
@@ -422,12 +420,10 @@ html::-webkit-scrollbar { display: none; }
 
 @media (max-width: 900px) {
   .name-band { grid-template-columns: 1fr; gap: 28px; }
-  .name-lines { left: 0; width: 100%; opacity: .6; }
   .local-grid { grid-template-columns: 1fr 1fr; }
   .local-card:nth-child(3) { padding-left: 0; border-left: 0; }
   .local-card:nth-child(n+3) { border-top: 1px solid #171d2a20; }
   .contact-side { position: static; }
-  .principles-after-dark { margin-top: 78px; }
 }
 @media (max-width: 680px) {
   .name-band { margin-top: 48px; padding: 36px 22px; }
@@ -436,5 +432,5 @@ html::-webkit-scrollbar { display: none; }
   .local-grid { grid-template-columns: 1fr; margin-top: 27px; }
   .local-card, .local-card + .local-card { padding: 18px 0; border-left: 0; }
   .local-card + .local-card { border-top: 1px solid #171d2a20; }
-  .principles-after-dark { margin-top: 70px; }
 }
+.name-meta span + span::before { margin-right: 14px; color: #5d6b80; content: "/"; }

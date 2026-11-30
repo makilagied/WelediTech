@@ -444,11 +444,12 @@ export const en: Dictionary = {
         { title: 'English and Swahili', description: 'Products and interfaces that speak to your customers and staff in the language they prefer.' },
       ],
     },
-    services: {
-      kicker: 'WHAT WE DO',
-      titleLines: ['Many services.', 'One team.'],
-      intro: 'Twelve services in three groups, so you can start where you need to and grow from there.',
-      countLabel: 'services',
+    cta: {
+      kicker: 'WORK WITH WELEDI',
+      titleLines: ['Expertise,', 'at your side.'],
+      body: 'Whether you’re starting something new or untangling what you have, we’d like to hear about it.',
+      button: 'Start a conversation',
+      asideLabel: 'WE REPLY WITH HONEST NEXT STEPS',
     },
   },
 

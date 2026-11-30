@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { getDictionary } from '@/content'
+import type { Dictionary } from '@/content/types'
 import { localePath, type Locale } from '@/lib/i18n'
 import { site } from '@/lib/site'
 
@@ -9,8 +10,15 @@ import { site } from '@/lib/site'
 const contactLines = [24, 110, 196, 280, 364, 450, 536]
 
 /** Closing call to action: faint lines converge on a glowing point beside the email address. */
-export function ContactCta({ locale, id = 'contact', buttonHref, buttonLabel }: { locale: Locale; id?: string; buttonHref?: string; buttonLabel?: string }) {
-  const { contactCta } = getDictionary(locale).common
+export function ContactCta({ locale, id = 'contact', buttonHref, buttonLabel, copy }: {
+  locale: Locale
+  id?: string
+  buttonHref?: string
+  buttonLabel?: string
+  /** Page-specific wording; defaults to the shared common.contactCta copy. */
+  copy?: Dictionary['common']['contactCta']
+}) {
+  const contactCta = copy ?? getDictionary(locale).common.contactCta
 
   return (
     <section className="contact-section scroll-reveal" id={id} aria-labelledby={`${id}-title`}>

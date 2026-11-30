@@ -94,7 +94,8 @@ export type Dictionary = {
     name: { kicker: string; word: string; pronunciation: string; wordType: string; definition: string; body: string }
     mission: { kicker: string; titleLines: TitleLines; items: readonly Item[] }
     local: { kicker: string; titleLines: TitleLines; intro: string; items: readonly Item[] }
-    services: { kicker: string; titleLines: TitleLines; intro: string; countLabel: string }
+    /** Closing call to action, distinct from the shared one used on the home and service pages. */
+    cta: { kicker: string; titleLines: TitleLines; body: string; button: string; asideLabel: string }
   }
   contact: {
     metaTitle: string
