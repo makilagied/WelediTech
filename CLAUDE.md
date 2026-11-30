@@ -10,7 +10,7 @@ Bilingual (English/Swahili) marketing site for Weledi Tech, a software engineeri
 
 ```bash
 pnpm install
-pnpm dev                # dev server
+pnpm dev                # dev server on http://localhost:3030
 pnpm build              # production build
 pnpm start              # serve the production build
 pnpm exec tsc --noEmit  # type check
@@ -90,7 +90,7 @@ Almost all styling is **hand-written CSS in `app/globals.css`, not Tailwind util
   - It works only because `.weledi-shell` uses `overflow: clip`; `overflow: hidden` precedes it as a fallback for older browsers. Never put `overflow: hidden/auto/scroll` on an ancestor of the header.
   - `.is-scrolled` fades in the frosted, full-width `.site-header::before`.
   - `html { scroll-padding-top }` must stay equal to the header height (82px, or 72px on phones).
-- **Scroll reveal:** `ScrollReveal` adds `motion-ready` to `<html>` and `is-visible` to `.scroll-reveal` sections as they enter view, and re-runs on navigation. Content is hidden only under `.motion-ready`, so it stays visible without JS or with reduced motion.
+- **Scroll reveal:** `ScrollReveal` adds `motion-ready` to `<html>` and `is-visible` to `.scroll-reveal` sections as they enter view (12% visible). It removes the class again once a section is fully off screen, so sections animate out and back in on every pass. It also re-runs on navigation. Content is hidden only under `.motion-ready`, so it stays visible without JS or with reduced motion.
 
 ### Images
 
