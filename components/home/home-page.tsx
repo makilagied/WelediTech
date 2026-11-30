@@ -1,17 +1,22 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ArrowRight, ArrowUpRight, Blocks, Database, Focus, Lightbulb, RefreshCw, ShieldCheck } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Focus, GraduationCap, HeartPulse, Landmark, PiggyBank, RefreshCw, ShieldCheck, Smartphone, Store } from 'lucide-react'
 import { CapabilityStage } from '@/components/home/capability-stage'
 import { ApproachSection } from '@/components/sections/approach-section'
 import { ContactCta } from '@/components/sections/contact-cta'
+import { EngageSection } from '@/components/sections/engage-section'
+import { FaqSection } from '@/components/sections/faq-section'
 import { PrinciplesSection } from '@/components/sections/principles-section'
 import { ServicesSection } from '@/components/sections/services-section'
+import { JsonLd } from '@/components/site/json-ld'
 import { SiteShell } from '@/components/site/site-shell'
 import { getDictionary } from '@/content'
 import { localePath, type Locale } from '@/lib/i18n'
 import { pageMetadata } from '@/lib/metadata'
+import { faqJsonLd } from '@/lib/structured-data'
 
-const workIcons = [Blocks, Database, Lightbulb]
+// Same order as home.industries.items in the dictionaries.
+const industryIcons = [PiggyBank, Landmark, GraduationCap, HeartPulse, Store, Smartphone]
 export const principleIcons = [ShieldCheck, Focus, RefreshCw]
 
 export function homeMetadata(locale: Locale): Metadata {
@@ -70,23 +75,21 @@ export function HomePage({ locale }: { locale: Locale }) {
 
       <ServicesSection locale={locale} id="capabilities" kicker={home.servicesSection.kicker} titleLines={home.servicesSection.titleLines} intro={home.servicesSection.intro} />
 
-      <ApproachSection id="approach" kicker={home.approach.kicker} titleLines={home.approach.titleLines} intro={home.approach.intro} link={{ href: contactHref, label: home.approach.link }} steps={home.approach.steps} />
-
-      <section className="work-section scroll-reveal" id="work" aria-labelledby="work-title">
+      {/* Industries reuse the work-panel layout (copy left, list right, converge diagram in the corner). */}
+      <section className="work-section scroll-reveal" id="industries" aria-labelledby="industries-title">
         <div className="work-copy">
-          <span className="section-kicker section-kicker-light"><i /> {home.work.kicker}</span>
-          <h2 id="work-title">{home.work.title}</h2>
-          <p>{home.work.intro}</p>
-          <Link className="work-link" href={contactHref}>{home.work.link} <ArrowUpRight aria-hidden="true" /></Link>
+          <span className="section-kicker section-kicker-light"><i /> {home.industries.kicker}</span>
+          <h2 id="industries-title">{home.industries.title}</h2>
+          <p>{home.industries.intro}</p>
+          <Link className="work-link" href={contactHref}>{home.industries.link} <ArrowUpRight aria-hidden="true" /></Link>
         </div>
-        <div className="work-list">
-          {home.work.themes.map((theme, index) => {
-            const Icon = workIcons[index % workIcons.length]
+        <div className="work-list industries-list">
+          {home.industries.items.map((item, index) => {
+            const Icon = industryIcons[index % industryIcons.length]
             return (
-              <article className="work-row" key={theme.title}>
+              <article className="work-row" key={item.title}>
                 <span className="work-row-icon"><Icon aria-hidden="true" /></span>
-                <div><span className="work-row-index">0{index + 1} / {home.work.indexLabel}</span><h3>{theme.title}</h3><p>{theme.description}</p></div>
-                <ArrowUpRight className="work-row-arrow" aria-hidden="true" />
+                <div><span className="work-row-index">0{index + 1} / {home.industries.indexLabel}</span><h3>{item.title}</h3><p>{item.description}</p></div>
               </article>
             )
           })}
@@ -106,7 +109,14 @@ export function HomePage({ locale }: { locale: Locale }) {
         </div>
       </section>
 
+      <ApproachSection id="approach" kicker={home.approach.kicker} titleLines={home.approach.titleLines} intro={home.approach.intro} link={{ href: contactHref, label: home.approach.link }} steps={home.approach.steps} />
+
+      <EngageSection id="engage" copy={home.engage} />
+
       <PrinciplesSection id="principles" kicker={home.principles.kicker} titleLines={home.principles.titleLines} intro={home.principles.intro} items={home.principles.items} icons={principleIcons} />
+
+      <FaqSection id="faq" copy={home.faq} />
+      <JsonLd data={faqJsonLd(locale)} />
 
       <ContactCta locale={locale} />
     </SiteShell>

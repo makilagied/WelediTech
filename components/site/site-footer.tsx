@@ -33,6 +33,7 @@ export function SiteFooter({ locale, languageHrefs }: { locale: Locale; language
               <li><Link href={localePath(locale, '/about')}>{nav.about}</Link></li>
               <li><Link href={`${localePath(locale)}#approach`}>{nav.approach}</Link></li>
               <li><Link href={localePath(locale, '/contact')}>{nav.cta}</Link></li>
+              <li><Link href={localePath(locale, '/privacy')}>{footer.privacy}</Link></li>
             </ul>
           </div>
           <div>

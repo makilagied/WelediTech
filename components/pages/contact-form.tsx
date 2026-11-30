@@ -13,13 +13,14 @@ type Props = {
   email: string
   /** wa.me number; the WhatsApp button only appears when this is set in lib/site.ts. */
   whatsapp: string | null
+  privacyHref: string
 }
 
 /**
  * Enquiry form without a backend: it composes the message and hands it to the visitor's
  * email app (or WhatsApp). Swap handleSubmit for a server action once a mail service is chosen.
  */
-export function ContactForm({ labels, groups, email, whatsapp }: Props) {
+export function ContactForm({ labels, groups, email, whatsapp, privacyHref }: Props) {
   const [sent, setSent] = useState(false)
   const serviceSelect = useRef<HTMLSelectElement>(null)
   const services = groups.flatMap((group) => group.services)
@@ -96,11 +97,11 @@ export function ContactForm({ labels, groups, email, whatsapp }: Props) {
         </label>
       </div>
       <div className="form-actions">
-        <button className="button-primary" type="submit" value="email">{labels.submitEmail} <ArrowUpRight aria-hidden="true" /></button>
+        <button className="button-primary" type="submit" value="email">{labels.submit} <ArrowUpRight aria-hidden="true" /></button>
         {whatsapp && <button className="button-secondary" type="submit" value="whatsapp"><MessageCircle aria-hidden="true" /> {labels.submitWhatsapp}</button>}
       </div>
       <p className="form-note" aria-live="polite">
-        {sent ? <>{labels.sent} <a href={`mailto:${email}`}>{email}</a>.</> : labels.note}
+        {sent ? <>{labels.sent} <a href={`mailto:${email}`}>{email}</a>.</> : <>{labels.note} <a href={privacyHref}>{labels.privacyLink}</a>.</>}
       </p>
     </form>
   )

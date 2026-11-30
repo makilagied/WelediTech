@@ -4,6 +4,7 @@ import { ArrowUpRight } from 'lucide-react'
 import './globals.css'
 import { WelediLogo } from '@/components/weledi-logo'
 import { getDictionary } from '@/content'
+import { fontVariables } from '@/lib/fonts'
 
 // 404 for URLs that match no route at all. With two root layouts (English and Swahili) there is
 // no single layout to build it from, so this page brings its own <html> (needs experimental.globalNotFound).
@@ -17,7 +18,7 @@ export default function GlobalNotFound() {
   const sw = getDictionary('sw').common.notFound
 
   return (
-    <html lang="en">
+    <html lang="en" className={fontVariables}>
       <body className="antialiased">
         <div className="weledi-shell">
           <header className="site-header"><WelediLogo /></header>

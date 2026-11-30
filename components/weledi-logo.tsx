@@ -4,7 +4,8 @@ import Link from 'next/link'
 // plus the wordmark. Keep the mark geometry in sync with public/icon.svg.
 export function WelediLogo({ href = '/', label = 'Weledi Tech home', className = 'brand' }: { href?: string; label?: string; className?: string }) {
   return (
-    <Link className={className} href={href} aria-label={label}>
+    // The visible wordmark is the link's name; the hidden label adds context ("…home") for screen readers.
+    <Link className={className} href={href}>
       <svg className="brand-mark" viewBox="0 0 180 180" fill="none" aria-hidden="true" focusable="false">
         <circle cx="90" cy="90" r="90" fill="#3459db" />
         <g stroke="#ffffff" strokeWidth="12" strokeLinecap="round">
@@ -15,6 +16,7 @@ export function WelediLogo({ href = '/', label = 'Weledi Tech home', className =
         <circle cx="134" cy="90" r="12" fill="#8bd9f7" />
       </svg>
       <span>weledi<span className="brand-light">tech</span></span>
+      <span className="sr-only">, {label}</span>
     </Link>
   )
 }

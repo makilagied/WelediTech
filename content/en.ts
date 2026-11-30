@@ -47,6 +47,7 @@ export const en: Dictionary = {
       rights: 'All rights reserved.',
       companyTitle: 'Company',
       contactTitle: 'Contact',
+      privacy: 'Privacy policy',
     },
     notFound: {
       metaTitle: 'Page not found | Weledi Tech',
@@ -100,17 +101,31 @@ export const en: Dictionary = {
         { title: 'Refine', description: 'Launch with care, learn from real use, and keep sharpening what matters.' },
       ],
     },
-    work: {
-      kicker: 'WHERE WE MAKE A DIFFERENCE',
+    industries: {
+      kicker: 'INDUSTRIES WE SERVE',
       title: 'Complexity is a good place to start.',
       intro:
-        'Every organization reaches a moment when its technology needs to catch up with its ambition. We take the tangle and turn it into a clear next step.',
-      link: 'Talk through a challenge',
-      indexLabel: 'OPPORTUNITY',
-      themes: [
-        { title: 'Digital products', description: 'Take a promising idea from scattered requirements to a product people rely on.' },
-        { title: 'Connected platforms', description: 'Bring essential services and data together so they work as one, with less friction.' },
-        { title: 'Intelligent operations', description: 'Use automation and AI to turn complex work into clear, useful outcomes.' },
+        'Every sector has its own rules, systems, and customers. We bring the same clear process to each, and the local integrations that make it work in Tanzania.',
+      link: 'Talk through your sector',
+      indexLabel: 'SECTOR',
+      items: [
+        { title: 'Financial services & SACCOS', description: 'Member and loan management, mobile money, and USSD services people can trust.' },
+        { title: 'Government & public institutions', description: 'Citizen services, GePG payments, and integrations with public systems.' },
+        { title: 'Education', description: 'School management, fees, results, and parent communication in one place.' },
+        { title: 'Healthcare', description: 'Hospital and clinic systems for patients, billing, pharmacy, and reporting.' },
+        { title: 'Retail & distribution', description: 'POS, inventory, and field sales apps that keep every branch in sync.' },
+        { title: 'Fintech & mobile services', description: 'Payments, USSD, and SMS platforms built to reach every phone.' },
+      ],
+    },
+    engage: {
+      kicker: 'HOW WE ENGAGE',
+      titleLines: ['One partner.', 'The right way to work together.'],
+      intro: 'Every engagement starts with a conversation and a clear proposal. Then we choose the model that fits your goals, timeline, and budget.',
+      bestForLabel: 'BEST FOR',
+      models: [
+        { title: 'Fixed-scope project', description: 'An agreed scope, timeline, and price, delivered in phases with working software at each step.', bestFor: 'New websites, apps, and systems with clear requirements.' },
+        { title: 'Dedicated team', description: 'A team that works as an extension of yours, planning and building with you sprint by sprint.', bestFor: 'Evolving products and larger programmes of work.' },
+        { title: 'Ongoing support', description: 'A monthly arrangement for maintenance, monitoring, updates, and steady improvements.', bestFor: 'Systems already in use that need to stay healthy.' },
       ],
     },
     principles: {
@@ -121,6 +136,20 @@ export const en: Dictionary = {
         { title: 'Built for trust', description: 'Security, reliability, and accessibility are part of the work from day one.' },
         { title: 'Clarity over complexity', description: 'We simplify where we can, explain what we can’t, and make progress you can see.' },
         { title: 'Made to keep moving', description: 'Good software stays understandable and adaptable long after launch.' },
+      ],
+    },
+    faq: {
+      kicker: 'QUESTIONS',
+      titleLines: ['Clear answers', 'before you start.'],
+      intro: 'The questions we hear most often. If yours isn’t here, ask us directly.',
+      items: [
+        { question: 'How much does a project cost?', answer: 'It depends on scope. After a first conversation we give you a clear estimate, and we break larger projects into phases so you can see value before committing to everything.' },
+        { question: 'How long does a project take?', answer: 'A website can take a few weeks; a business system or app usually runs over several months. We deliver in phases, so you see working software early rather than waiting for one big launch.' },
+        { question: 'Can you integrate with mobile money, GePG, or government systems?', answer: 'Yes. Payment, USSD and SMS, and government integrations are core services for us, designed around official requirements and tested against real scenarios.' },
+        { question: 'Can you take over or improve an existing system?', answer: 'Yes. We start with a technical review of what you have, then recommend whether to maintain, improve, or gradually replace it, without disrupting your operations.' },
+        { question: 'Do you support systems after launch?', answer: 'Yes. Maintenance and support is one of our services: fixes, updates, security patches, and improvements, with a clear channel for your team to get help.' },
+        { question: 'Who owns the software you build?', answer: 'Ownership and licensing are agreed clearly in the contract before any work starts, so there are no surprises later.' },
+        { question: 'How do we get started?', answer: 'Send us a message describing what you want to achieve. We’ll set up a conversation, ask the right questions, and come back with clear next steps and a proposal.' },
       ],
     },
   },
@@ -355,6 +384,30 @@ export const en: Dictionary = {
     },
   },
 
+  privacy: {
+    metaTitle: 'Privacy policy | Weledi Tech',
+    metaDescription: 'How Weledi Tech collects, uses, and protects personal data shared through this website, in line with Tanzania’s Personal Data Protection Act.',
+    kicker: 'PRIVACY',
+    titleLines: ['Your data,', 'handled with care.'],
+    intro: 'This policy explains what personal data we collect through this website, why we collect it, and the choices and rights you have.',
+    updated: 'Last updated: 30 November 2026',
+    sections: [
+      { title: 'Who we are', paragraphs: ['Weledi Tech (“we”, “us”) is a software engineering company serving organizations in Tanzania. We are responsible for the personal data collected through this website. You can contact us about privacy at the email address at the end of this policy.'] },
+      { title: 'What we collect', paragraphs: [
+        'Information you give us: when you use our contact form or write to us, we receive your name, email address, and message, and any organization name, phone number, or service you choose to share.',
+        'Usage information: we use privacy-friendly analytics that count page visits without cookies and without identifying you. Our hosting provider also keeps standard technical logs, such as IP address and browser type, to keep the site secure and working.',
+      ] },
+      { title: 'How we use it', paragraphs: ['We use your information to reply to your enquiry, discuss and prepare proposals for work you ask about, and keep a record of our correspondence. We use usage information only to understand how the site is used and to improve it. We do not sell your personal data or use it for unrelated marketing.'] },
+      { title: 'Legal basis', paragraphs: ['We process your personal data with your consent, which you give when you contact us, and where it is necessary to take steps you request before entering into a contract with us, in line with the Personal Data Protection Act, 2022 of Tanzania.'] },
+      { title: 'Who we share it with', paragraphs: ['We share personal data only with service providers that help us run this website and deliver email, under appropriate safeguards, or where the law requires it. Some providers may process data outside Tanzania; where they do, we take steps to ensure your data remains protected.'] },
+      { title: 'How long we keep it', paragraphs: ['We keep enquiry correspondence only as long as needed to respond and to manage any resulting relationship, then delete or anonymize it unless the law requires us to keep it longer.'] },
+      { title: 'Your rights', paragraphs: ['You have the right to ask for access to the personal data we hold about you, to have it corrected or deleted, to object to or restrict how we use it, and to withdraw consent at any time. You can also lodge a complaint with the Personal Data Protection Commission of Tanzania.'] },
+      { title: 'Security', paragraphs: ['We use reasonable technical and organizational measures to protect personal data, including encrypted connections (HTTPS) and limited access to enquiries.'] },
+      { title: 'Cookies', paragraphs: ['This website does not use advertising or tracking cookies. If that changes, we will update this policy and ask for your consent where required.'] },
+      { title: 'Changes and contact', paragraphs: ['We may update this policy from time to time; the date at the top shows the latest version. For any privacy question or request, contact us at the email address below.'] },
+    ],
+  },
+
   about: {
     metaTitle: 'About us | Weledi Tech',
     metaDescription:
@@ -366,10 +419,37 @@ export const en: Dictionary = {
     primaryCta: 'Work with us',
     name: {
       kicker: 'OUR NAME',
-      title: 'Weledi means expertise.',
-      body: 'In Swahili, weledi means professional skill and mastery: the kind that comes from knowing a craft deeply. It’s the standard we hold ourselves to in every system we build.',
+      word: 'Weledi',
+      pronunciation: 'we · le · di',
+      wordType: 'noun · Swahili',
+      definition: 'Professional skill and mastery: the kind that comes from knowing a craft deeply.',
+      body: 'It’s the standard we hold ourselves to in every system we build, and the reason we chose it as our name.',
     },
-    servicesTitleLines: ['Many services.', 'One team.'],
+    mission: {
+      kicker: 'WHY WE EXIST',
+      titleLines: ['Clear technology,', 'for every organization.'],
+      items: [
+        { title: 'Our mission', description: 'To turn complexity into clear, dependable software that moves organizations in Tanzania forward.' },
+        { title: 'Our vision', description: 'A Tanzania where every organization, large or small, runs on technology that is clear, trusted, and built to last.' },
+      ],
+    },
+    local: {
+      kicker: 'BUILT FOR TANZANIA',
+      titleLines: ['Global standards.', 'Local know-how.'],
+      intro: 'We build to modern engineering standards, shaped by how business really works here.',
+      items: [
+        { title: 'Local integrations', description: 'Mobile money, GePG, USSD and SMS, and public systems are part of our everyday work, not an afterthought.' },
+        { title: 'Real-world conditions', description: 'We design for everyday networks, basic phones, and field teams who sometimes work offline.' },
+        { title: 'Sector knowledge', description: 'Schools, hospitals, SACCOS, retailers, and public institutions each have their own rules. We learn them.' },
+        { title: 'English and Swahili', description: 'Products and interfaces that speak to your customers and staff in the language they prefer.' },
+      ],
+    },
+    services: {
+      kicker: 'WHAT WE DO',
+      titleLines: ['Many services.', 'One team.'],
+      intro: 'Twelve services in three groups, so you can start where you need to and grow from there.',
+      countLabel: 'services',
+    },
   },
 
   contact: {
@@ -389,13 +469,27 @@ export const en: Dictionary = {
       servicePlaceholder: 'Choose a service',
       other: 'Something else',
       message: 'Tell us about your project',
-      submitEmail: 'Send by email',
+      submit: 'Send message',
       submitWhatsapp: 'Send on WhatsApp',
-      note: 'Sending opens your email app with your message ready to go.',
-      sent: 'Your email app should open now. If it doesn’t, write to us directly at',
+      note: 'Sending opens your email app with your message ready to go. We’ll only use your details to reply. See our',
+      privacyLink: 'privacy policy',
+      sent: 'Your email app should open with your message ready to send. If it doesn’t, write to us at',
       subject: 'Project enquiry from',
       bodyLabels: { name: 'Name', organization: 'Organization', email: 'Email', phone: 'Phone', service: 'Service' },
     },
     details: { title: 'Other ways to reach us', email: 'Email', phone: 'Phone', whatsapp: 'WhatsApp', address: 'Office' },
+    next: {
+      title: 'What happens next',
+      steps: [
+        { title: 'We read your message', description: 'Someone on our team reviews what you’re trying to achieve.' },
+        { title: 'We talk it through', description: 'A short conversation to understand your goals, constraints, and timeline.' },
+        { title: 'You get a clear proposal', description: 'Honest next steps, a recommended approach, and an estimate.' },
+      ],
+    },
+    faq: {
+      kicker: 'BEFORE YOU WRITE',
+      titleLines: ['Common', 'questions.'],
+      intro: 'Quick answers to what people usually ask before getting in touch.',
+    },
   },
 }

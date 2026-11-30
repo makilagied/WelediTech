@@ -53,7 +53,7 @@ export type Dictionary = {
       relatedTitle: string
       ctaButton: string
     }
-    footer: { note: string; rights: string; companyTitle: string; contactTitle: string }
+    footer: { note: string; rights: string; companyTitle: string; contactTitle: string; privacy: string }
     notFound: { metaTitle: string; title: string; body: string; home: string; contact: string }
   }
   home: {
@@ -67,8 +67,19 @@ export type Dictionary = {
     rail: { ariaLabel: string; inputs: readonly string[]; output: string; link: string }
     servicesSection: { kicker: string; titleLines: TitleLines; intro: string }
     approach: { kicker: string; titleLines: TitleLines; intro: string; link: string; steps: readonly Item[] }
-    work: { kicker: string; title: string; intro: string; link: string; indexLabel: string; themes: readonly Item[] }
+    industries: { kicker: string; title: string; intro: string; link: string; indexLabel: string; items: readonly Item[] }
+    engage: { kicker: string; titleLines: TitleLines; intro: string; bestForLabel: string; models: readonly (Item & { bestFor: string })[] }
     principles: { kicker: string; titleLines: TitleLines; intro: string; items: readonly Item[] }
+    faq: { kicker: string; titleLines: TitleLines; intro: string; items: readonly { question: string; answer: string }[] }
+  }
+  privacy: {
+    metaTitle: string
+    metaDescription: string
+    kicker: string
+    titleLines: TitleLines
+    intro: string
+    updated: string
+    sections: readonly { title: string; paragraphs: readonly string[] }[]
   }
   serviceGroups: Record<ServiceGroupId, { name: string; intro: string }>
   services: Record<ServiceSlug, ServiceContent>
@@ -79,8 +90,11 @@ export type Dictionary = {
     titleLines: TitleLines
     intro: string
     primaryCta: string
-    name: { kicker: string; title: string; body: string }
-    servicesTitleLines: TitleLines
+    /** Dictionary-entry style band explaining the name. */
+    name: { kicker: string; word: string; pronunciation: string; wordType: string; definition: string; body: string }
+    mission: { kicker: string; titleLines: TitleLines; items: readonly Item[] }
+    local: { kicker: string; titleLines: TitleLines; intro: string; items: readonly Item[] }
+    services: { kicker: string; titleLines: TitleLines; intro: string; countLabel: string }
   }
   contact: {
     metaTitle: string
@@ -98,13 +112,18 @@ export type Dictionary = {
       servicePlaceholder: string
       other: string
       message: string
-      submitEmail: string
+      submit: string
       submitWhatsapp: string
+      /** Shown under the buttons; the privacy link text is appended. */
       note: string
+      privacyLink: string
+      /** Shown after submitting, when the visitor's email app opens; the email address is appended. */
       sent: string
       subject: string
       bodyLabels: { name: string; organization: string; email: string; phone: string; service: string }
     }
     details: { title: string; email: string; phone: string; whatsapp: string; address: string }
+    next: { title: string; steps: readonly Item[] }
+    faq: { kicker: string; titleLines: TitleLines; intro: string }
   }
 }

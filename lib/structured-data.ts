@@ -58,6 +58,21 @@ export function organizationJsonLd(locale: Locale) {
   }
 }
 
+/** schema.org FAQPage for the home page FAQ. */
+export function faqJsonLd(locale: Locale) {
+  const { faq } = getDictionary(locale).home
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: locale,
+    mainEntity: faq.items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  }
+}
+
 /** schema.org Service + BreadcrumbList for a service page. */
 export function serviceJsonLd(locale: Locale, slug: ServiceSlug) {
   const service = getDictionary(locale).services[slug]

@@ -48,6 +48,7 @@ export const sw: Dictionary = {
       rights: 'Haki zote zimehifadhiwa.',
       companyTitle: 'Kampuni',
       contactTitle: 'Mawasiliano',
+      privacy: 'Sera ya faragha',
     },
     notFound: {
       metaTitle: 'Ukurasa haupatikani | Weledi Tech',
@@ -101,17 +102,31 @@ export const sw: Dictionary = {
         { title: 'Boresha', description: 'Tunazindua kwa umakini, tunajifunza kutokana na matumizi halisi na tunaendelea kuboresha yaliyo muhimu.' },
       ],
     },
-    work: {
-      kicker: 'TUNAPOLETA TOFAUTI',
+    industries: {
+      kicker: 'SEKTA TUNAZOHUDUMIA',
       title: 'Ugumu ni mahali pazuri pa kuanzia.',
       intro:
-        'Kila taasisi hufikia wakati ambapo teknolojia yake inahitaji kwenda sambamba na malengo yake. Tunachukua mkanganyiko huo na kuugeuza kuwa hatua inayofuata iliyo wazi.',
-      link: 'Tueleze changamoto yako',
-      indexLabel: 'FURSA',
-      themes: [
-        { title: 'Bidhaa za kidijitali', description: 'Tunachukua wazo lenye matumaini kutoka mahitaji yaliyotawanyika hadi bidhaa ambayo watu wanaitegemea.' },
-        { title: 'Majukwaa yaliyounganishwa', description: 'Tunaunganisha huduma na data muhimu ili zifanye kazi kama kitu kimoja, bila usumbufu.' },
-        { title: 'Uendeshaji wenye akili', description: 'Tunatumia uendeshaji wa kiotomatiki na akili bandia kugeuza kazi ngumu kuwa matokeo yaliyo wazi na yenye manufaa.' },
+        'Kila sekta ina taratibu, mifumo na wateja wake. Tunaleta mchakato uleule ulio wazi kwa kila moja, pamoja na miunganiko ya ndani inayofanya kazi Tanzania.',
+      link: 'Tueleze kuhusu sekta yako',
+      indexLabel: 'SEKTA',
+      items: [
+        { title: 'Huduma za fedha na SACCOS', description: 'Usimamizi wa wanachama na mikopo, pesa kwa simu na huduma za USSD zinazoaminika.' },
+        { title: 'Serikali na taasisi za umma', description: 'Huduma kwa wananchi, malipo ya GePG na miunganiko na mifumo ya umma.' },
+        { title: 'Elimu', description: 'Usimamizi wa shule, ada, matokeo na mawasiliano na wazazi mahali pamoja.' },
+        { title: 'Afya', description: 'Mifumo ya hospitali na zahanati kwa wagonjwa, bili, famasia na ripoti.' },
+        { title: 'Biashara na usambazaji', description: 'POS, usimamizi wa bidhaa na programu za mauzo zinazofanya kila tawi liende sambamba.' },
+        { title: 'Fintech na huduma za simu', description: 'Majukwaa ya malipo, USSD na SMS yaliyojengwa kufikia kila simu.' },
+      ],
+    },
+    engage: {
+      kicker: 'TUNAVYOSHIRIKIANA',
+      titleLines: ['Mshirika mmoja.', 'Njia sahihi ya kufanya kazi pamoja.'],
+      intro: 'Kila ushirikiano huanza na mazungumzo na pendekezo lililo wazi. Kisha tunachagua mfumo unaofaa malengo, muda na bajeti yako.',
+      bestForLabel: 'INAFAA KWA',
+      models: [
+        { title: 'Mradi wenye wigo maalum', description: 'Wigo, muda na bei vilivyokubaliwa, vinavyotolewa kwa awamu na programu inayofanya kazi kila hatua.', bestFor: 'Tovuti, programu na mifumo mipya yenye mahitaji yaliyo wazi.' },
+        { title: 'Timu maalum', description: 'Timu inayofanya kazi kama sehemu ya timu yako, ikipanga na kujenga pamoja nawe hatua kwa hatua.', bestFor: 'Bidhaa zinazokua na programu kubwa za kazi.' },
+        { title: 'Msaada endelevu', description: 'Makubaliano ya kila mwezi kwa matengenezo, ufuatiliaji, masasisho na maboresho ya mara kwa mara.', bestFor: 'Mifumo inayotumika tayari inayohitaji kubaki imara.' },
       ],
     },
     principles: {
@@ -122,6 +137,20 @@ export const sw: Dictionary = {
         { title: 'Imejengwa kuaminika', description: 'Usalama, uthabiti na upatikanaji kwa wote ni sehemu ya kazi tangu siku ya kwanza.' },
         { title: 'Uwazi kuliko ugumu', description: 'Tunarahisisha pale tunapoweza, tunaeleza pale tusipoweza na tunaonyesha maendeleo unayoweza kuyaona.' },
         { title: 'Imeundwa kuendelea', description: 'Programu nzuri hubaki rahisi kueleweka na kubadilika muda mrefu baada ya kuzinduliwa.' },
+      ],
+    },
+    faq: {
+      kicker: 'MASWALI',
+      titleLines: ['Majibu wazi', 'kabla ya kuanza.'],
+      intro: 'Maswali tunayoulizwa mara nyingi. Kama swali lako halipo hapa, tuulize moja kwa moja.',
+      items: [
+        { question: 'Mradi unagharimu kiasi gani?', answer: 'Inategemea wigo wa kazi. Baada ya mazungumzo ya kwanza tunakupa makadirio yaliyo wazi, na tunagawa miradi mikubwa kwa awamu ili uone thamani kabla ya kujifunga kwa kila kitu.' },
+        { question: 'Mradi unachukua muda gani?', answer: 'Tovuti inaweza kuchukua wiki chache; mfumo wa biashara au programu ya simu kwa kawaida huchukua miezi kadhaa. Tunatoa kazi kwa awamu, hivyo unaona programu inayofanya kazi mapema badala ya kusubiri uzinduzi mmoja mkubwa.' },
+        { question: 'Mnaweza kuunganisha na pesa kwa simu, GePG au mifumo ya serikali?', answer: 'Ndiyo. Miunganiko ya malipo, USSD na SMS, na mifumo ya serikali ni huduma zetu kuu, zilizoundwa kulingana na mahitaji rasmi na kujaribiwa kwa hali halisi.' },
+        { question: 'Mnaweza kuchukua au kuboresha mfumo uliopo?', answer: 'Ndiyo. Tunaanza na tathmini ya kiufundi ya ulichonacho, kisha tunapendekeza kama kuutunza, kuuboresha au kuubadilisha hatua kwa hatua, bila kuvuruga shughuli zako.' },
+        { question: 'Mnatoa msaada baada ya uzinduzi?', answer: 'Ndiyo. Matengenezo na msaada ni moja ya huduma zetu: marekebisho, masasisho, viraka vya usalama na maboresho, pamoja na njia ya wazi kwa timu yako kupata msaada.' },
+        { question: 'Nani anamiliki programu mnayoijenga?', answer: 'Umiliki na leseni hukubaliwa wazi kwenye mkataba kabla kazi haijaanza, ili kusiwe na mshangao baadaye.' },
+        { question: 'Tunaanzaje?', answer: 'Tutumie ujumbe ukieleza unachotaka kufanikisha. Tutapanga mazungumzo, tutauliza maswali sahihi na kurudi na hatua zinazofuata pamoja na pendekezo.' },
       ],
     },
   },
@@ -356,6 +385,30 @@ export const sw: Dictionary = {
     },
   },
 
+  privacy: {
+    metaTitle: 'Sera ya faragha | Weledi Tech',
+    metaDescription: 'Jinsi Weledi Tech inavyokusanya, kutumia na kulinda taarifa binafsi zinazoshirikiwa kupitia tovuti hii, kwa mujibu wa Sheria ya Ulinzi wa Taarifa Binafsi ya Tanzania.',
+    kicker: 'FARAGHA',
+    titleLines: ['Taarifa zako,', 'zinalindwa kwa umakini.'],
+    intro: 'Sera hii inaeleza taarifa binafsi tunazokusanya kupitia tovuti hii, kwa nini tunazikusanya, na haki na chaguo ulizonazo.',
+    updated: 'Ilisasishwa mwisho: 30 Novemba 2026',
+    sections: [
+      { title: 'Sisi ni nani', paragraphs: ['Weledi Tech (“sisi”) ni kampuni ya uhandisi wa programu inayohudumia taasisi nchini Tanzania. Tunawajibika kwa taarifa binafsi zinazokusanywa kupitia tovuti hii. Unaweza kuwasiliana nasi kuhusu faragha kupitia barua pepe iliyo mwisho wa sera hii.'] },
+      { title: 'Tunachokusanya', paragraphs: [
+        'Taarifa unazotupa: unapotumia fomu yetu ya mawasiliano au kutuandikia, tunapokea jina lako, barua pepe na ujumbe wako, pamoja na jina la taasisi, namba ya simu au huduma utakazochagua kushiriki.',
+        'Taarifa za matumizi: tunatumia takwimu zinazolinda faragha zinazohesabu kutembelewa kwa kurasa bila vidakuzi (cookies) na bila kukutambua. Mtoa huduma wetu wa uhifadhi pia huhifadhi kumbukumbu za kawaida za kiufundi, kama anwani ya IP na aina ya kivinjari, ili tovuti iwe salama na ifanye kazi.',
+      ] },
+      { title: 'Tunavyozitumia', paragraphs: ['Tunatumia taarifa zako kujibu ombi lako, kujadili na kuandaa mapendekezo ya kazi unayouliza, na kuhifadhi kumbukumbu ya mawasiliano yetu. Tunatumia taarifa za matumizi kuelewa jinsi tovuti inavyotumika na kuiboresha tu. Hatuuzi taarifa zako binafsi wala kuzitumia kwa matangazo yasiyohusiana.'] },
+      { title: 'Msingi wa kisheria', paragraphs: ['Tunachakata taarifa zako binafsi kwa ridhaa yako, unayoitoa unapowasiliana nasi, na pale inapohitajika kuchukua hatua unazoomba kabla ya kuingia mkataba nasi, kwa mujibu wa Sheria ya Ulinzi wa Taarifa Binafsi ya mwaka 2022 ya Tanzania.'] },
+      { title: 'Tunaowashirikisha', paragraphs: ['Tunashiriki taarifa binafsi na watoa huduma wanaotusaidia kuendesha tovuti hii na kutuma barua pepe tu, chini ya kinga zinazofaa, au pale sheria inapotutaka. Baadhi ya watoa huduma wanaweza kuchakata taarifa nje ya Tanzania; wanapofanya hivyo, tunachukua hatua kuhakikisha taarifa zako zinabaki salama.'] },
+      { title: 'Muda tunaozihifadhi', paragraphs: ['Tunahifadhi mawasiliano ya maombi kwa muda unaohitajika kujibu na kusimamia uhusiano wowote utakaofuata tu, kisha tunayafuta au kuyafanya yasitambulike isipokuwa sheria ikitutaka kuyahifadhi kwa muda mrefu zaidi.'] },
+      { title: 'Haki zako', paragraphs: ['Una haki ya kuomba kuona taarifa binafsi tulizonazo kukuhusu, kuzirekebisha au kuzifuta, kupinga au kuzuia jinsi tunavyozitumia, na kuondoa ridhaa yako wakati wowote. Unaweza pia kuwasilisha malalamiko kwa Tume ya Ulinzi wa Taarifa Binafsi ya Tanzania.'] },
+      { title: 'Usalama', paragraphs: ['Tunatumia hatua za kiufundi na za kitaasisi zinazofaa kulinda taarifa binafsi, ikiwemo miunganisho iliyosimbwa (HTTPS) na ufikiaji mdogo wa maombi.'] },
+      { title: 'Vidakuzi', paragraphs: ['Tovuti hii haitumii vidakuzi vya matangazo wala vya ufuatiliaji. Hili likibadilika, tutasasisha sera hii na kuomba ridhaa yako pale inapohitajika.'] },
+      { title: 'Mabadiliko na mawasiliano', paragraphs: ['Tunaweza kusasisha sera hii mara kwa mara; tarehe iliyo juu inaonyesha toleo la karibuni. Kwa swali au ombi lolote kuhusu faragha, wasiliana nasi kupitia barua pepe iliyo hapa chini.'] },
+    ],
+  },
+
   about: {
     metaTitle: 'Kuhusu sisi | Weledi Tech',
     metaDescription:
@@ -367,10 +420,37 @@ export const sw: Dictionary = {
     primaryCta: 'Fanya kazi nasi',
     name: {
       kicker: 'JINA LETU',
-      title: 'Weledi ni umahiri.',
-      body: 'Weledi ni neno la Kiswahili linalomaanisha ujuzi na umahiri wa kitaaluma unaotokana na kuijua kazi kwa kina. Hicho ndicho kiwango tunachojiwekea katika kila mfumo tunaoujenga.',
+      word: 'Weledi',
+      pronunciation: 'we · le · di',
+      wordType: 'nomino · Kiswahili',
+      definition: 'Ujuzi na umahiri wa kitaaluma unaotokana na kuijua kazi kwa kina.',
+      body: 'Hicho ndicho kiwango tunachojiwekea katika kila mfumo tunaoujenga, na ndiyo sababu tulilichagua kuwa jina letu.',
     },
-    servicesTitleLines: ['Huduma nyingi.', 'Timu moja.'],
+    mission: {
+      kicker: 'KWA NINI TUPO',
+      titleLines: ['Teknolojia iliyo wazi,', 'kwa kila taasisi.'],
+      items: [
+        { title: 'Dhamira yetu', description: 'Kugeuza ugumu kuwa programu iliyo wazi na inayoaminika inayozipeleka mbele taasisi za Tanzania.' },
+        { title: 'Dira yetu', description: 'Tanzania ambapo kila taasisi, kubwa au ndogo, inaendeshwa na teknolojia iliyo wazi, inayoaminika na iliyojengwa kudumu.' },
+      ],
+    },
+    local: {
+      kicker: 'IMEJENGWA KWA AJILI YA TANZANIA',
+      titleLines: ['Viwango vya kimataifa.', 'Uelewa wa ndani.'],
+      intro: 'Tunajenga kwa viwango vya kisasa vya uhandisi, tukizingatia jinsi biashara inavyofanyika hapa kweli.',
+      items: [
+        { title: 'Miunganiko ya ndani', description: 'Pesa kwa simu, GePG, USSD na SMS, na mifumo ya umma ni sehemu ya kazi yetu ya kila siku.' },
+        { title: 'Mazingira halisi', description: 'Tunasanifu kwa mitandao ya kawaida, simu za kawaida na timu za uwandani zinazofanya kazi bila mtandao mara nyingine.' },
+        { title: 'Uelewa wa sekta', description: 'Shule, hospitali, SACCOS, wafanyabiashara na taasisi za umma kila moja ina taratibu zake. Tunazijifunza.' },
+        { title: 'Kiingereza na Kiswahili', description: 'Bidhaa na miundo inayozungumza na wateja na wafanyakazi wako kwa lugha wanayoipendelea.' },
+      ],
+    },
+    services: {
+      kicker: 'TUNACHOFANYA',
+      titleLines: ['Huduma nyingi.', 'Timu moja.'],
+      intro: 'Huduma kumi na mbili katika makundi matatu, ili uanze unapohitaji na kukua kutoka hapo.',
+      countLabel: 'huduma',
+    },
   },
 
   contact: {
@@ -390,13 +470,27 @@ export const sw: Dictionary = {
       servicePlaceholder: 'Chagua huduma',
       other: 'Kitu kingine',
       message: 'Tueleze kuhusu mradi wako',
-      submitEmail: 'Tuma kwa barua pepe',
+      submit: 'Tuma ujumbe',
       submitWhatsapp: 'Tuma kwa WhatsApp',
-      note: 'Kutuma kutafungua programu yako ya barua pepe ukiwa na ujumbe tayari.',
-      sent: 'Programu yako ya barua pepe inapaswa kufunguka sasa. Isipofunguka, tuandikie moja kwa moja kwenye',
+      note: 'Kutuma kutafungua programu yako ya barua pepe ukiwa na ujumbe tayari. Tutatumia taarifa zako kujibu tu. Soma',
+      privacyLink: 'sera yetu ya faragha',
+      sent: 'Programu yako ya barua pepe inapaswa kufunguka ukiwa na ujumbe tayari. Isipofunguka, tuandikie kwenye',
       subject: 'Maombi ya mradi kutoka kwa',
       bodyLabels: { name: 'Jina', organization: 'Taasisi', email: 'Barua pepe', phone: 'Simu', service: 'Huduma' },
     },
     details: { title: 'Njia nyingine za kuwasiliana', email: 'Barua pepe', phone: 'Simu', whatsapp: 'WhatsApp', address: 'Ofisi' },
+    next: {
+      title: 'Kinachofuata',
+      steps: [
+        { title: 'Tunasoma ujumbe wako', description: 'Mtu katika timu yetu anapitia unachotaka kufanikisha.' },
+        { title: 'Tunazungumza', description: 'Mazungumzo mafupi kuelewa malengo, vikwazo na muda wako.' },
+        { title: 'Unapata pendekezo wazi', description: 'Hatua za kweli zinazofuata, mbinu tunayopendekeza na makadirio.' },
+      ],
+    },
+    faq: {
+      kicker: 'KABLA YA KUANDIKA',
+      titleLines: ['Maswali', 'ya kawaida.'],
+      intro: 'Majibu ya haraka kwa maswali ambayo watu huuliza kabla ya kuwasiliana nasi.',
+    },
   },
 }

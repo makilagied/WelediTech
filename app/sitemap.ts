@@ -3,7 +3,7 @@ import { serviceSlugs } from '@/content'
 import { localePath, locales } from '@/lib/i18n'
 import { absoluteUrl } from '@/lib/site'
 
-const paths = ['/', '/about', '/contact', ...serviceSlugs.map((slug) => `/services/${slug}`)]
+const paths = ['/', '/about', '/contact', '/privacy', ...serviceSlugs.map((slug) => `/services/${slug}`)]
 
 // Every page in both languages, each listing its translations for search engines.
 export default function sitemap(): MetadataRoute.Sitemap {

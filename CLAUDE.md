@@ -44,7 +44,11 @@ There is no lint script and no test setup. `next.config.mjs` sets `typescript.ig
 
 - **Internal links:** always build them with `localePath(locale, path)` from `lib/i18n.ts`. It returns the root path for English and `/sw…` for Swahili.
 - **Page frame:** each page renders `SiteShell` (`components/site/`) with its locale-free `path`. `SiteShell` provides the skip link, the sticky `SiteHeader` (client component holding menu and scroll state), `<main>`, `SiteFooter`, and `ScrollReveal`. It also builds the EN/SW switch hrefs from `path`.
-- **Shared sections:** `components/sections/` holds the service cards, approach steps, principles cards and contact CTA. The home, About and service pages reuse them. The `id` passed in must be unique per page, because headings use `${id}-title` for `aria-labelledby`.
+- **Shared sections:** `components/sections/` holds the service groups, approach steps, principles cards, engagement models (`engage-section`), FAQ (`faq-section`, native `<details>`, plus FAQPage JSON-LD on the home page) and the contact CTA. The home, About and service pages reuse them.
+- **Home page order:** hero (slides auto-advance every 6s and pause on hover or focus; `SLIDE_MS` in `capability-stage.tsx` must match the `slide-progress` animation in CSS), converge rail, services, industries (reusing the work-panel layout), approach, how we engage, principles, FAQ, contact CTA.
+- **About page order:** hero; "Weledi" set as a dictionary entry (dark `.name-band` with converge lines); mission and vision; built for Tanzania; approach; principles; service-group cards; CTA. Copy is in `about.*`.
+- **Contact page:** form beside a "What happens next" card and a contact-methods card, then a short FAQ that reuses home FAQ entries chosen by index (`contactFaqIndexes` in `contact-page.tsx`, so update it if the FAQ order changes).
+- **Privacy policy:** `/privacy` is a draft for legal review, written around Tanzania's Personal Data Protection Act 2022. Its copy is in the dictionaries under `privacy`. It describes the current setup (mailto form, cookieless analytics), so update it if data handling changes, such as adding a mail provider. The `id` passed in must be unique per page, because headings use `${id}-title` for `aria-labelledby`.
 
 ### SEO
 
@@ -103,5 +107,7 @@ Almost all styling is **hand-written CSS in `app/globals.css`, not Tailwind util
 ### Other notes
 
 - shadcn uses the `base-nova` style, so primitives come from `@base-ui/react`, not Radix. Add components with `pnpm dlx shadcn@latest add <name>`. `components/ui/button.tsx` is currently unused. The path alias `@/*` maps to the repo root.
-- `@vercel/analytics` is rendered only when `NODE_ENV === 'production'`.
+- `@vercel/analytics` is rendered only when `VERCEL=1` at build time, i.e. when hosted on Vercel. Elsewhere its script would 404.
+- **Fonts:** Geist and Geist Mono, self-hosted via `next/font` in `lib/fonts.ts` and exposed as `--font-sans` and `--font-mono` on `<html>`. CSS uses `var(--font-sans)` and `var(--font-mono)` with Arial and monospace as fallbacks. `global-not-found.tsx` applies the font variables itself, because it bypasses the layouts.
+- **Accessibility:** Lighthouse scores 100 for accessibility, best practices and SEO. Keep small grey text at #5f6977 or #687180 or darker (4.5:1 on the paper background). Visible link text must be part of the accessible name: use `.sr-only` spans for extra context rather than `aria-label`.
 - The viewport is locked to a light colour scheme; no dark tokens are defined.
